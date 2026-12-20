@@ -2,7 +2,7 @@
   "versionCode": 140,
   "versionName": "1.119",
   "apkUrl": "https://raw.githubusercontent.com/mhrmhr415-cell/novix-feed-pub/main/test/Novix-1.119-x86.apk",
-  "sha256": "9f1759933ae4dbd39f921ab56e7f8fb089be18648b0d5a0a3bf22070cc958067",
+  "sha256": "5a8f23a8a8ebba1510ca581646d7ac73e254c3268f0e45816cc07a4342873d07",
   "size": 21716856,
   "minSdk": 24,
   "notes": "Novix 1.119 (versionCode 140) - x86 test build for the emulator."
