@@ -1,14 +1,14 @@
 {
-  "versionCode": 159,
-  "versionName": "1.138",
-  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.138-arm64.apk",
-  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.138-x86.apk",
-  "sha256": "0011cdbaaa6e0280c060b386ca3cddbd499573d5b6c804a4b3149aa7bbc46d0b",
-  "sha256_32": "6d6fc08f44a727214508b1ce3f28037f43da6339f3ffaeab9e40c98bf6e6bcb7",
+  "versionCode": 161,
+  "versionName": "1.140",
+  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.140-arm64.apk",
+  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.140-x86.apk",
+  "sha256": "96c7f99522b137209cae281e44d887429c061bdcc9a2e1627021c64033309e83",
+  "sha256_32": "4280646a12746133e6d7faccb6a4ca7919ea0dad2adee365dbc7c487ff66c725",
   "size": 20328315,
   "size32": 21729144,
   "minSdk": 24,
   "nodesUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/nodes.json",
   "nodesSha": "3053d601a8778999ae58dc16766f030cae3ae8068f28ffc117a223f6ed00c3f4",
-  "notes": "تحديث 1.138: إصلاحات القطع والاستقرار، مع قراءة الفيد من الرابط المباشر أولاً واختيار العقدة بالعنوان."
+  "notes": "تحديث 1.140: يستخدم قائمة العقد الخاصة بدل القائمة العامة، مع إصلاحات القطع والاستقرار."
 }
