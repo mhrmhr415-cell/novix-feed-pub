@@ -9,6 +9,6 @@
   "size32": 21729144,
   "minSdk": 24,
   "nodesUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/nodes.json",
-  "nodesSha": "3053d601a8778999ae58dc16766f030cae3ae8068f28ffc117a223f6ed00c3f4",
+  "nodesSha": "922637e5f7266704c71673bb6c98935514df198003256e42556bf5ade849541e",
   "notes": "تحديث 1.141: إزالة استيراد الاشتراكات العامة والاعتماد على قائمة العقد الخاصة، مع تشخيص DNS مباشر."
 }
