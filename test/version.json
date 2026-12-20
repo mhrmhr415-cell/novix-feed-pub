@@ -1,14 +1,14 @@
 {
-  "versionCode": 146,
-  "versionName": "1.125",
-  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.125-x86.apk",
-  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.125-x86.apk",
-  "sha256": "aa1f939d1db76cbb862a68017713b0149641499964d56893263a067d16709d95",
-  "sha256_32": "aa1f939d1db76cbb862a68017713b0149641499964d56893263a067d16709d95",
+  "versionCode": 148,
+  "versionName": "1.127",
+  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.127-x86.apk",
+  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.127-x86.apk",
+  "sha256": "e8285dfc5f2a221077cd41ac4b24892c95cc241be3ec3ab78a68e14406ef40dd",
+  "sha256_32": "e8285dfc5f2a221077cd41ac4b24892c95cc241be3ec3ab78a68e14406ef40dd",
   "size": 21725048,
   "size32": 21725048,
   "minSdk": 24,
   "nodesUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/nodes.json",
   "nodesSha": "f72a791e740173cade6a704d57e75e9da5e2d85061260e742f8cfa5cb8894b35",
-  "notes": "Novix 1.125 (versionCode 146). قائمة الخوادم أصبحت تُقرأ من ملف على الشبكة مع التحقق من بصمته، فتتحدث الخوادم دون تحديث التطبيق. وإلغاء حدود السرعة المصطنعة وتحسين BBR."
+  "notes": "نفس تحسينات 1.126، مع قياس سريع على عقد الفيد للتحقق من سرعة الاستجابة وصحتها."
 }
