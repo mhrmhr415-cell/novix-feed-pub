@@ -1,9 +1,9 @@
 {
-  "versionCode": 137,
-  "versionName": "1.116",
-  "apkUrl": "https://raw.githubusercontent.com/mhrmhr415-cell/novix-feed-pub/main/Novix-1.116-arm64.apk",
-  "sha256": "d99803eaa1e2cdaf0a2e934f6620182e6707db67048f57e587134306091e48b0",
+  "versionCode": 138,
+  "versionName": "1.117",
+  "apkUrl": "https://raw.githubusercontent.com/mhrmhr415-cell/novix-feed-pub/main/Novix-1.117-arm64.apk",
+  "sha256": "e16367bf3186ca655f97120741f14dbc29637cdc76a08f0a9df69623c7da1c50",
   "size": 20316027,
   "minSdk": 24,
-  "notes": "Novix 1.116 (versionCode 137)."
+  "notes": "Novix 1.117 (versionCode 138). بوابة أول داتا: المحاولة الأولى 12-15 ثانية، والثانية والثالثة 20 ثانية، والباقي 25. لا تبديل أثناء التنزيل: نافذة «الترافيك شغال» أصبحت 10 ثوانٍ بدل 3. اختيار سيرفر يدوي بدون واجهة عبر novix://node/<id>. السجل يعرض عنوان IP ومركز البيانات الذي يخرج منه النفق."
 }
