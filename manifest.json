@@ -1,14 +1,14 @@
 {
-  "versionCode": 158,
-  "versionName": "1.137",
-  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.137-arm64.apk",
-  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.137-x86.apk",
-  "sha256": "6089f5537076decb7e00e64369fceedbcb5477b03d51af46eaf91bf15c03f4fc",
-  "sha256_32": "cde4ffec832baca86add1742a06f2cffb4f90dc5bf387901619592df612f3dcc",
+  "versionCode": 159,
+  "versionName": "1.138",
+  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.138-arm64.apk",
+  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.138-x86.apk",
+  "sha256": "0011cdbaaa6e0280c060b386ca3cddbd499573d5b6c804a4b3149aa7bbc46d0b",
+  "sha256_32": "6d6fc08f44a727214508b1ce3f28037f43da6339f3ffaeab9e40c98bf6e6bcb7",
   "size": 20328315,
-  "size32": 21725048,
+  "size32": 21729144,
   "minSdk": 24,
   "nodesUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/nodes.json",
-  "nodesSha": "0041fd6c482f24e00f5cf29cd275f03141dee661b37eb2e88489756253c998ba",
-  "notes": "تحديث 1.137: قراءة الفيد من الرابط المباشر أولاً ثم الدومين ثم الاحتياطي، واختيار العقدة بالعنوان، مع إصلاحات إضافية."
+  "nodesSha": "bc3a9ced6614d13bbe3c8a45633caca55b45c47fd26e3e799ee6f3abb6727d8e",
+  "notes": "تحديث 1.138: إصلاحات القطع والاستقرار، مع قراءة الفيد من الرابط المباشر أولاً واختيار العقدة بالعنوان."
 }
