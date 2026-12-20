@@ -1,14 +1,14 @@
 {
-  "versionCode": 177,
-  "versionName": "1.156",
-  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.156-arm64.apk",
-  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.156-x86.apk",
-  "sha256": "d5818fee7a8a38a11cd0438fec5ed9fe8ccac3211eef5d602d077b39f5178a0f",
-  "sha256_32": "d274d70ffd8f3ce225f917b95de85b9d379a001ce8e675d2b9266c4e4a90db91",
-  "size": 20332411,
+  "versionCode": 181,
+  "versionName": "1.160",
+  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.160-arm64.apk",
+  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.160-x86.apk",
+  "sha256": "69a1a45aef7feff44922ef1cd5f26de58cbc5aacedf169d29d953e9d1f01f88e",
+  "sha256_32": "1d68fd16f97b25fba912b1d4786482474cc5f0240bafb65a82ab22601ee2d4ac",
+  "size": 20336507,
   "size32": 21733240,
   "minSdk": 24,
   "nodesUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/nodes.json",
   "nodesSha": "07c30e9a30b96e1bb9c24a5f7888bb60f2fd943b38ea056490d29e33c6cf1c75",
-  "notes": "تحديث 1.156: تحسينات الأداء والاستقرار، مع قائمة عقد محدثة (72 عقدة)."
+  "notes": "تحديث 1.160: اختيار العقدة بقياس على الجهاز، وإغلاق mux في كل المسارات، وقياس سرعة بثلاثة مسارات، وإصلاحات واجهة."
 }
