@@ -68,9 +68,11 @@
       "public_key": "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs",
       "short_id": "361d0dd59c70516f"
      }
-    }
+    },
+    "flow": "xtls-rprx-vision"
    },
-   "rank": 1
+   "rank": 1,
+   "flow": "xtls-rprx-vision"
   },
   {
    "tag": "nl-1921f4-162",
@@ -118,9 +120,11 @@
       "public_key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
       "short_id": "e1fe01eaac657173"
      }
-    }
+    },
+    "flow": "xtls-rprx-vision"
    },
-   "rank": 2
+   "rank": 2,
+   "flow": "xtls-rprx-vision"
   },
   {
    "tag": "lt-891f0d-55",
@@ -168,9 +172,11 @@
       "public_key": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
       "short_id": "0b7a02ad3ef5b4e3"
      }
-    }
+    },
+    "flow": "xtls-rprx-vision"
    },
-   "rank": 3
+   "rank": 3,
+   "flow": "xtls-rprx-vision"
   },
   {
    "tag": "nl-1921f4-115",
@@ -218,9 +224,11 @@
       "public_key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
       "short_id": "e1fe01eaac657173"
      }
-    }
+    },
+    "flow": "xtls-rprx-vision"
    },
-   "rank": 4
+   "rank": 4,
+   "flow": "xtls-rprx-vision"
   },
   {
    "tag": "nl-1921f4-125",
@@ -268,9 +276,11 @@
       "public_key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
       "short_id": "e1fe01eaac657173"
      }
-    }
+    },
+    "flow": "xtls-rprx-vision"
    },
-   "rank": 5
+   "rank": 5,
+   "flow": "xtls-rprx-vision"
   },
   {
    "tag": "nl-1921f4-144",
@@ -318,9 +328,11 @@
       "public_key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
       "short_id": "e1fe01eaac657173"
      }
-    }
+    },
+    "flow": "xtls-rprx-vision"
    },
-   "rank": 6
+   "rank": 6,
+   "flow": "xtls-rprx-vision"
   },
   {
    "tag": "sg-432a6c-68",
@@ -784,9 +796,11 @@
       "public_key": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
       "short_id": "0b7a02ad3ef5b4e3"
      }
-    }
+    },
+    "flow": "xtls-rprx-vision"
    },
-   "rank": 15
+   "rank": 15,
+   "flow": "xtls-rprx-vision"
   },
   {
    "tag": "lt-891f0d-61",
@@ -834,9 +848,11 @@
       "public_key": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
       "short_id": "0b7a02ad3ef5b4e3"
      }
-    }
+    },
+    "flow": "xtls-rprx-vision"
    },
-   "rank": 16
+   "rank": 16,
+   "flow": "xtls-rprx-vision"
   },
   {
    "tag": "nl-1921f4-160",
@@ -884,9 +900,11 @@
       "public_key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
       "short_id": "e1fe01eaac657173"
      }
-    }
+    },
+    "flow": "xtls-rprx-vision"
    },
-   "rank": 17
+   "rank": 17,
+   "flow": "xtls-rprx-vision"
   },
   {
    "tag": "nl-2d6b68-52",
@@ -934,9 +952,11 @@
       "public_key": "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM",
       "short_id": "3c32e1d148f1b29c"
      }
-    }
+    },
+    "flow": "xtls-rprx-vision"
    },
-   "rank": 18
+   "rank": 18,
+   "flow": "xtls-rprx-vision"
   },
   {
    "tag": "us2-reality-61",
