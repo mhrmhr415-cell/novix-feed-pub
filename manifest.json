@@ -1,14 +1,14 @@
 {
-  "versionCode": 194,
-  "versionName": "1.173",
-  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.173-arm64.apk",
-  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.173-x86.apk",
-  "sha256": "fcb7b3a1523f4b7960e4ba5d5610ba38180d9d775ac65777d467e2b1ea576648",
-  "sha256_32": "cce8c733ca0ac9fc0e96b063bb7287eb90d05a6936ae50b6572aaf1ca9801da4",
-  "size": 20340666,
+  "versionCode": 196,
+  "versionName": "1.175",
+  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.175-arm64.apk",
+  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.175-x86.apk",
+  "sha256": "d2382cbccfa2309a31a230c8e91fefd4af98e06851ad38c2b72b55ef71109135",
+  "sha256_32": "f398399d1d0ec3bc2efcd4cf627c63f7cfe0d563403d545a7b4475db6de00ac6",
+  "size": 20344762,
   "size32": 21741495,
   "minSdk": 24,
   "nodesUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/nodes.json",
   "nodesSha": "8462bfd714695ed0a1a9e8fd66a4cd7124a6aaaa319db67b53bea19b3f91bbb0",
-  "notes": "تحديث 1.173: إصلاح قراءة حقول العقد (flow/sni/fp/pbk/sid)، وإصلاح مراقب الشبكة وتبديل السيرفر، وDNS عبر النفق."
+  "notes": "تحديث 1.175: إصلاحات استقرار وأداء، مع قائمة العقد المحدثة (80 عقدة)."
 }
