@@ -1,9 +1,9 @@
 {
-  "versionCode": 121,
-  "versionName": "1.100",
-  "apkUrl": "https://raw.githubusercontent.com/mhrmhr415-cell/novix-feed-pub/main/Novix-1.100-arm64.apk",
-  "sha256": "854e51d4485208a04047db86884bbecef97dbcad9f15c5e5e9e6b2c59f5cb99d",
+  "versionCode": 122,
+  "versionName": "1.101",
+  "apkUrl": "https://raw.githubusercontent.com/mhrmhr415-cell/novix-feed-pub/main/Novix-1.101-arm64.apk",
+  "sha256": "df13ce27294b0488ee09b6e043e3be18d054159214491675ce0aa17316eaaeb4",
   "size": 20213483,
   "minSdk": 24,
-  "notes": "Novix 1.100 (versionCode 121)."
+  "notes": "Novix 1.101 (versionCode 122)."
 }
