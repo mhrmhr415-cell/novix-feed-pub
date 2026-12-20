@@ -1,9 +1,9 @@
 {
-  "versionCode": 142,
-  "versionName": "1.121",
-  "apkUrl": "https://raw.githubusercontent.com/mhrmhr415-cell/novix-feed-pub/main/Novix-1.121-arm64.apk",
-  "sha256": "4763decc691d9b2f4eca0965cd1e73cba1fa616f53ba9ca87f3e63234251ca47",
+  "versionCode": 143,
+  "versionName": "1.122",
+  "apkUrl": "https://raw.githubusercontent.com/mhrmhr415-cell/novix-feed-pub/main/Novix-1.122-arm64.apk",
+  "sha256": "62f5a455bfa2574b2b63faee1f8df1c38e2e39b1e71a73d01b86cd5912432766",
   "size": 20324219,
   "minSdk": 24,
-  "notes": "Novix 1.121 (versionCode 142). ترتيب الخوادم أصبح مبنياً على فحص الوصول من داخل الصين، والخوادم المحجوبة أُزيلت. رسائل الأخطاء أصبحت بالعربية مع خطوة عملية واحدة لكل رسالة. فحص الخدمة الدوري لا يوقظ الهاتف ولا يعمل أثناء تشغيل النفق."
+  "notes": "Novix 1.122 (versionCode 143). رفع سقف السرعة المخصص للخادم إلى 50/200 ميجابت. إضافة خادم جديد تم التحقق من وصوله من الصين."
 }
