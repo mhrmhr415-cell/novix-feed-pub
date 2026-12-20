@@ -1,0 +1,1076 @@
+{
+ "generated_at": "2026-12-20T22:34:49+0200",
+ "round": 1,
+ "method": "TCP connect -> full handshake + HTTP (gstatic 204) -> real 256KB download through the node; a node is admitted only if BOTH of the last two passes succeeded",
+ "ranking_caveat": "Speed/latency measured from a NON-CHINA exit. China reachability is checked by a separate team and is NOT part of this ranking.",
+ "sources": [
+  "v2rayfree.cc",
+  "passionsu-su/free-nodes",
+  "ermaozi/get_subscribe",
+  "0xRadikal/Free-v2ray-Configs",
+  "Au1rxx/free-vpn-subscriptions"
+ ],
+ "count": 20,
+ "nodes": [
+  {
+   "tag": "gb-vless-1",
+   "protocol": "vless-reality",
+   "server": "185.122.130.25",
+   "port": 52014,
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "password": null,
+   "flow": "xtls-rprx-vision",
+   "sni": "cloudflare.com",
+   "fingerprint": "random",
+   "reality": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "network": "tcp",
+   "ws": null,
+   "obfs": null,
+   "source": "v2rayfree.cc",
+   "label": "🇬🇧 英国 01 | v2rayfree.cc",
+   "measured": {
+    "kbps": 1127,
+    "delay_ms": 75,
+    "passes_ok": 2,
+    "last_check": "2026-12-20T22:34:19"
+   },
+   "exit": {
+    "country": "GB",
+    "city": "London",
+    "ip": "185.122.131.28",
+    "asn": "AS25335 NEXT GLOBAL SERVICES L.P."
+   },
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "gb-vless-1",
+    "server": "185.122.130.25",
+    "server_port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "flow": "xtls-rprx-vision",
+    "tls": {
+     "enabled": true,
+     "server_name": "cloudflare.com",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "random"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short_id": "d4b7e8c1a9f2b3e5"
+     }
+    }
+   }
+  },
+  {
+   "tag": "jp-vless-2",
+   "protocol": "vless-reality",
+   "server": "158.101.151.157",
+   "port": 443,
+   "uuid": "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a",
+   "password": null,
+   "flow": "xtls-rprx-vision",
+   "sni": "www.microsoft.com",
+   "fingerprint": "firefox",
+   "reality": {
+    "public-key": "99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8",
+    "short-id": "684c7531e599dec0"
+   },
+   "network": "tcp",
+   "ws": null,
+   "obfs": null,
+   "source": "radikal",
+   "label": "JP 🇯🇵 | @Raydikalx | 37E9D6",
+   "measured": {
+    "kbps": 323,
+    "delay_ms": 336,
+    "passes_ok": 2,
+    "last_check": "2026-12-20T22:34:19"
+   },
+   "exit": {
+    "country": "JP",
+    "city": "Tokyo",
+    "ip": "158.101.151.157",
+    "asn": "AS31898 Oracle Corporation"
+   },
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "jp-vless-2",
+    "server": "158.101.151.157",
+    "server_port": 443,
+    "uuid": "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a",
+    "flow": "xtls-rprx-vision",
+    "tls": {
+     "enabled": true,
+     "server_name": "www.microsoft.com",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "firefox"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8",
+      "short_id": "684c7531e599dec0"
+     }
+    }
+   }
+  },
+  {
+   "tag": "jp-vless-3",
+   "protocol": "vless-reality",
+   "server": "116.206.93.33",
+   "port": 443,
+   "uuid": "6860a77e-bade-46f9-a014-07a9d5403e1f",
+   "password": null,
+   "flow": "xtls-rprx-vision",
+   "sni": "www.apple.com",
+   "fingerprint": "firefox",
+   "reality": {
+    "public-key": "QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI",
+    "short-id": "9b395e284c122848"
+   },
+   "network": "tcp",
+   "ws": null,
+   "obfs": null,
+   "source": "radikal",
+   "label": "JP 🇯🇵 | @Raydikalx | 40A9A4",
+   "measured": {
+    "kbps": 285,
+    "delay_ms": 347,
+    "passes_ok": 2,
+    "last_check": "2026-12-20T22:34:19"
+   },
+   "exit": {
+    "country": "JP",
+    "city": "Chiyoda City",
+    "ip": "116.206.93.33",
+    "asn": "AS51847 Nearoute Limited"
+   },
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "jp-vless-3",
+    "server": "116.206.93.33",
+    "server_port": 443,
+    "uuid": "6860a77e-bade-46f9-a014-07a9d5403e1f",
+    "flow": "xtls-rprx-vision",
+    "tls": {
+     "enabled": true,
+     "server_name": "www.apple.com",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "firefox"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI",
+      "short_id": "9b395e284c122848"
+     }
+    }
+   }
+  },
+  {
+   "tag": "jp-vless-4",
+   "protocol": "vless-reality",
+   "server": "103.137.215.121",
+   "port": 443,
+   "uuid": "7d68db13-75fc-4b2f-a2c6-e4923dc3d308",
+   "password": null,
+   "flow": "xtls-rprx-vision",
+   "sni": "www.apple.com",
+   "fingerprint": "firefox",
+   "reality": {
+    "public-key": "Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA",
+    "short-id": "9de0781494911ff3"
+   },
+   "network": "tcp",
+   "ws": null,
+   "obfs": null,
+   "source": "radikal",
+   "label": "JP 🇯🇵 | @Raydikalx | 358E73",
+   "measured": {
+    "kbps": 276,
+    "delay_ms": 342,
+    "passes_ok": 2,
+    "last_check": "2026-12-20T22:34:19"
+   },
+   "exit": {
+    "country": "JP",
+    "city": "Chiyoda City",
+    "ip": "103.137.215.121",
+    "asn": "AS51847 Nearoute Limited"
+   },
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "jp-vless-4",
+    "server": "103.137.215.121",
+    "server_port": 443,
+    "uuid": "7d68db13-75fc-4b2f-a2c6-e4923dc3d308",
+    "flow": "xtls-rprx-vision",
+    "tls": {
+     "enabled": true,
+     "server_name": "www.apple.com",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "firefox"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA",
+      "short_id": "9de0781494911ff3"
+     }
+    }
+   }
+  },
+  {
+   "tag": "jp-vless-5",
+   "protocol": "vless-reality",
+   "server": "82.47.148.34",
+   "port": 52014,
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "password": null,
+   "flow": "xtls-rprx-vision",
+   "sni": "cloudflare.com",
+   "fingerprint": "chrome",
+   "reality": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "network": "tcp",
+   "ws": null,
+   "obfs": null,
+   "source": "radikal",
+   "label": "JP 🇯🇵 | @Raydikalx | ED7B82",
+   "measured": {
+    "kbps": 252,
+    "delay_ms": 396,
+    "passes_ok": 2,
+    "last_check": "2026-12-20T22:34:19"
+   },
+   "exit": {
+    "country": "JP",
+    "city": "Tokyo",
+    "ip": "82.47.148.159",
+    "asn": "AS212238 Datacamp Limited"
+   },
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "jp-vless-5",
+    "server": "82.47.148.34",
+    "server_port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "flow": "xtls-rprx-vision",
+    "tls": {
+     "enabled": true,
+     "server_name": "cloudflare.com",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "chrome"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short_id": "d4b7e8c1a9f2b3e5"
+     }
+    }
+   }
+  },
+  {
+   "tag": "jp-vless-6",
+   "protocol": "vless-reality",
+   "server": "38.207.136.179",
+   "port": 443,
+   "uuid": "aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6",
+   "password": null,
+   "flow": "xtls-rprx-vision",
+   "sni": "www.apple.com",
+   "fingerprint": "random",
+   "reality": {
+    "public-key": "qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co",
+    "short-id": "e60808a5876b245d"
+   },
+   "network": "tcp",
+   "ws": null,
+   "obfs": null,
+   "source": "radikal",
+   "label": "HK 🇭🇰 | @Raydikalx | 9739CE",
+   "measured": {
+    "kbps": 252,
+    "delay_ms": 394,
+    "passes_ok": 2,
+    "last_check": "2026-12-20T22:34:19"
+   },
+   "exit": {
+    "country": "JP",
+    "city": "Tokyo",
+    "ip": "38.207.136.179",
+    "asn": "AS51847 Nearoute Limited"
+   },
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "jp-vless-6",
+    "server": "38.207.136.179",
+    "server_port": 443,
+    "uuid": "aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6",
+    "flow": "xtls-rprx-vision",
+    "tls": {
+     "enabled": true,
+     "server_name": "www.apple.com",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "random"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co",
+      "short_id": "e60808a5876b245d"
+     }
+    }
+   }
+  },
+  {
+   "tag": "jp-vless-7",
+   "protocol": "vless-reality",
+   "server": "82.47.148.25",
+   "port": 52014,
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "password": null,
+   "flow": "xtls-rprx-vision",
+   "sni": "cloudflare.com",
+   "fingerprint": "chrome",
+   "reality": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "network": "tcp",
+   "ws": null,
+   "obfs": null,
+   "source": "radikal",
+   "label": "JP 🇯🇵 | @Raydikalx | 614E8B",
+   "measured": {
+    "kbps": 251,
+    "delay_ms": 372,
+    "passes_ok": 2,
+    "last_check": "2026-12-20T22:34:19"
+   },
+   "exit": {
+    "country": "JP",
+    "city": "Tokyo",
+    "ip": "82.47.148.149",
+    "asn": "AS212238 Datacamp Limited"
+   },
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "jp-vless-7",
+    "server": "82.47.148.25",
+    "server_port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "flow": "xtls-rprx-vision",
+    "tls": {
+     "enabled": true,
+     "server_name": "cloudflare.com",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "chrome"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short_id": "d4b7e8c1a9f2b3e5"
+     }
+    }
+   }
+  },
+  {
+   "tag": "jp-vless-8",
+   "protocol": "vless-reality",
+   "server": "82.47.148.16",
+   "port": 52014,
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "password": null,
+   "flow": "xtls-rprx-vision",
+   "sni": "cloudflare.com",
+   "fingerprint": "random",
+   "reality": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "network": "tcp",
+   "ws": null,
+   "obfs": null,
+   "source": "radikal",
+   "label": "JP 🇯🇵 | @Raydikalx | 20A0BB",
+   "measured": {
+    "kbps": 241,
+    "delay_ms": 433,
+    "passes_ok": 2,
+    "last_check": "2026-12-20T22:34:19"
+   },
+   "exit": {
+    "country": "JP",
+    "city": "Tokyo",
+    "ip": "82.47.148.139",
+    "asn": "AS212238 Datacamp Limited"
+   },
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "jp-vless-8",
+    "server": "82.47.148.16",
+    "server_port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "flow": "xtls-rprx-vision",
+    "tls": {
+     "enabled": true,
+     "server_name": "cloudflare.com",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "random"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short_id": "d4b7e8c1a9f2b3e5"
+     }
+    }
+   }
+  },
+  {
+   "tag": "hk-vless-9",
+   "protocol": "vless-reality",
+   "server": "151.247.44.7",
+   "port": 52014,
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "password": null,
+   "flow": "xtls-rprx-vision",
+   "sni": "cloudflare.com",
+   "fingerprint": "random",
+   "reality": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "network": "tcp",
+   "ws": null,
+   "obfs": null,
+   "source": "radikal",
+   "label": "HK 🇭🇰 | @Raydikalx | 5E313D",
+   "measured": {
+    "kbps": 215,
+    "delay_ms": 434,
+    "passes_ok": 2,
+    "last_check": "2026-12-20T22:34:19"
+   },
+   "exit": {
+    "country": "HK",
+    "city": "Hong Kong",
+    "ip": "151.247.44.135",
+    "asn": "AS212238 Datacamp Limited"
+   },
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "hk-vless-9",
+    "server": "151.247.44.7",
+    "server_port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "flow": "xtls-rprx-vision",
+    "tls": {
+     "enabled": true,
+     "server_name": "cloudflare.com",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "random"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short_id": "d4b7e8c1a9f2b3e5"
+     }
+    }
+   }
+  },
+  {
+   "tag": "de-vless-10",
+   "protocol": "vless-reality",
+   "server": "82.153.62.134",
+   "port": 52014,
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "password": null,
+   "flow": "xtls-rprx-vision",
+   "sni": "cloudflare.com",
+   "fingerprint": "random",
+   "reality": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "network": "tcp",
+   "ws": null,
+   "obfs": null,
+   "source": "v2rayfree.cc",
+   "label": "🇩🇪 德国 02 | v2rayfree.cc",
+   "measured": {
+    "kbps": 199,
+    "delay_ms": 482,
+    "passes_ok": 2,
+    "last_check": "2026-12-20T22:34:19"
+   },
+   "exit": {
+    "country": "DE",
+    "city": "Frankfurt am Main",
+    "ip": "104.250.162.87",
+    "asn": "AS212238 Datacamp Limited"
+   },
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "de-vless-10",
+    "server": "82.153.62.134",
+    "server_port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "flow": "xtls-rprx-vision",
+    "tls": {
+     "enabled": true,
+     "server_name": "cloudflare.com",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "random"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short_id": "d4b7e8c1a9f2b3e5"
+     }
+    }
+   }
+  },
+  {
+   "tag": "kr-vless-11",
+   "protocol": "vless-reality",
+   "server": "141.164.34.105",
+   "port": 52014,
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "password": null,
+   "flow": "xtls-rprx-vision",
+   "sni": "cloudflare.com",
+   "fingerprint": "random",
+   "reality": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "network": "tcp",
+   "ws": null,
+   "obfs": null,
+   "source": "radikal",
+   "label": "KR 🇰🇷 | @Raydikalx | D67358",
+   "measured": {
+    "kbps": 196,
+    "delay_ms": 547,
+    "passes_ok": 2,
+    "last_check": "2026-12-20T22:34:19"
+   },
+   "exit": {
+    "country": "KR",
+    "city": "Seoul",
+    "ip": "141.164.34.105",
+    "asn": "AS20473 The Constant Company, LLC"
+   },
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "kr-vless-11",
+    "server": "141.164.34.105",
+    "server_port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "flow": "xtls-rprx-vision",
+    "tls": {
+     "enabled": true,
+     "server_name": "cloudflare.com",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "random"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short_id": "d4b7e8c1a9f2b3e5"
+     }
+    }
+   }
+  },
+  {
+   "tag": "hk-vless-12",
+   "protocol": "vless-reality",
+   "server": "187.54.52.254",
+   "port": 15670,
+   "uuid": "601cb3b6-a056-40cb-a8fe-90832111fca2",
+   "password": null,
+   "flow": "xtls-rprx-vision",
+   "sni": "www.lovelive-anime.jp",
+   "fingerprint": "firefox",
+   "reality": {
+    "public-key": "V-qxCxy3KTQMAPQiZm638mbZXVpxVw1VOCUDcvLdY3Q",
+    "short-id": "d405e0cb146f67f2"
+   },
+   "network": "tcp",
+   "ws": null,
+   "obfs": null,
+   "source": "radikal",
+   "label": "HK 🇭🇰 | @Raydikalx | 128F6A",
+   "measured": {
+    "kbps": 188,
+    "delay_ms": 533,
+    "passes_ok": 2,
+    "last_check": "2026-12-20T22:34:19"
+   },
+   "exit": {
+    "country": "HK",
+    "city": "Hong Kong",
+    "ip": "187.54.52.254",
+    "asn": "AS137897 PAN-LIAN TECHNOLOGY CO., LIMITED"
+   },
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "hk-vless-12",
+    "server": "187.54.52.254",
+    "server_port": 15670,
+    "uuid": "601cb3b6-a056-40cb-a8fe-90832111fca2",
+    "flow": "xtls-rprx-vision",
+    "tls": {
+     "enabled": true,
+     "server_name": "www.lovelive-anime.jp",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "firefox"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "V-qxCxy3KTQMAPQiZm638mbZXVpxVw1VOCUDcvLdY3Q",
+      "short_id": "d405e0cb146f67f2"
+     }
+    }
+   }
+  },
+  {
+   "tag": "sg-vless-13",
+   "protocol": "vless-reality",
+   "server": "178.83.114.25",
+   "port": 52014,
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "password": null,
+   "flow": "xtls-rprx-vision",
+   "sni": "cloudflare.com",
+   "fingerprint": "chrome",
+   "reality": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "network": "tcp",
+   "ws": null,
+   "obfs": null,
+   "source": "radikal",
+   "label": "SG 🇸🇬 | @Raydikalx | 0F7945",
+   "measured": {
+    "kbps": 177,
+    "delay_ms": 544,
+    "passes_ok": 2,
+    "last_check": "2026-12-20T22:34:19"
+   },
+   "exit": {
+    "country": "SG",
+    "city": "Singapore",
+    "ip": "178.93.171.21",
+    "asn": "AS212238 Datacamp Limited"
+   },
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "sg-vless-13",
+    "server": "178.83.114.25",
+    "server_port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "flow": "xtls-rprx-vision",
+    "tls": {
+     "enabled": true,
+     "server_name": "cloudflare.com",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "chrome"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short_id": "d4b7e8c1a9f2b3e5"
+     }
+    }
+   }
+  },
+  {
+   "tag": "sg-vless-14",
+   "protocol": "vless-reality",
+   "server": "66.90.116.78",
+   "port": 443,
+   "uuid": "29fa207c-e157-4aac-b0fb-1eda28031788",
+   "password": null,
+   "flow": "xtls-rprx-vision",
+   "sni": "www.apple.com",
+   "fingerprint": "firefox",
+   "reality": {
+    "public-key": "2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I",
+    "short-id": "e148f71a25c7f167"
+   },
+   "network": "tcp",
+   "ws": null,
+   "obfs": null,
+   "source": "radikal",
+   "label": "SG 🇸🇬 | @Raydikalx | 82A6FD",
+   "measured": {
+    "kbps": 176,
+    "delay_ms": 583,
+    "passes_ok": 2,
+    "last_check": "2026-12-20T22:34:19"
+   },
+   "exit": {
+    "country": "SG",
+    "city": "Singapore",
+    "ip": "66.90.116.78",
+    "asn": "AS30058 FDCservers.net"
+   },
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "sg-vless-14",
+    "server": "66.90.116.78",
+    "server_port": 443,
+    "uuid": "29fa207c-e157-4aac-b0fb-1eda28031788",
+    "flow": "xtls-rprx-vision",
+    "tls": {
+     "enabled": true,
+     "server_name": "www.apple.com",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "firefox"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I",
+      "short_id": "e148f71a25c7f167"
+     }
+    }
+   }
+  },
+  {
+   "tag": "sg-vless-15",
+   "protocol": "vless-reality",
+   "server": "178.83.114.61",
+   "port": 52014,
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "password": null,
+   "flow": "xtls-rprx-vision",
+   "sni": "cloudflare.com",
+   "fingerprint": "chrome",
+   "reality": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "network": "tcp",
+   "ws": null,
+   "obfs": null,
+   "source": "radikal",
+   "label": "SG 🇸🇬 | @Raydikalx | AF0D5A",
+   "measured": {
+    "kbps": 176,
+    "delay_ms": 567,
+    "passes_ok": 2,
+    "last_check": "2026-12-20T22:34:19"
+   },
+   "exit": {
+    "country": "SG",
+    "city": "Singapore",
+    "ip": "178.93.171.59",
+    "asn": "AS212238 Datacamp Limited"
+   },
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "sg-vless-15",
+    "server": "178.83.114.61",
+    "server_port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "flow": "xtls-rprx-vision",
+    "tls": {
+     "enabled": true,
+     "server_name": "cloudflare.com",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "chrome"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short_id": "d4b7e8c1a9f2b3e5"
+     }
+    }
+   }
+  },
+  {
+   "tag": "sg-vless-16",
+   "protocol": "vless-reality",
+   "server": "178.83.114.52",
+   "port": 52014,
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "password": null,
+   "flow": "xtls-rprx-vision",
+   "sni": "cloudflare.com",
+   "fingerprint": "firefox",
+   "reality": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "network": "tcp",
+   "ws": null,
+   "obfs": null,
+   "source": "radikal",
+   "label": "SG 🇸🇬 | @Raydikalx | 47BDB0",
+   "measured": {
+    "kbps": 174,
+    "delay_ms": 558,
+    "passes_ok": 2,
+    "last_check": "2026-12-20T22:34:19"
+   },
+   "exit": {
+    "country": "SG",
+    "city": "Singapore",
+    "ip": "178.93.171.53",
+    "asn": "AS212238 Datacamp Limited"
+   },
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "sg-vless-16",
+    "server": "178.83.114.52",
+    "server_port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "flow": "xtls-rprx-vision",
+    "tls": {
+     "enabled": true,
+     "server_name": "cloudflare.com",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "firefox"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short_id": "d4b7e8c1a9f2b3e5"
+     }
+    }
+   }
+  },
+  {
+   "tag": "sg-vless-17",
+   "protocol": "vless-reality",
+   "server": "178.83.114.115",
+   "port": 52014,
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "password": null,
+   "flow": "xtls-rprx-vision",
+   "sni": "cloudflare.com",
+   "fingerprint": "chrome",
+   "reality": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "network": "tcp",
+   "ws": null,
+   "obfs": null,
+   "source": "radikal",
+   "label": "SG 🇸🇬 | @Raydikalx | 32832B",
+   "measured": {
+    "kbps": 166,
+    "delay_ms": 576,
+    "passes_ok": 2,
+    "last_check": "2026-12-20T22:34:19"
+   },
+   "exit": {
+    "country": "SG",
+    "city": "Singapore",
+    "ip": "178.93.171.113",
+    "asn": "AS212238 Datacamp Limited"
+   },
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "sg-vless-17",
+    "server": "178.83.114.115",
+    "server_port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "flow": "xtls-rprx-vision",
+    "tls": {
+     "enabled": true,
+     "server_name": "cloudflare.com",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "chrome"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short_id": "d4b7e8c1a9f2b3e5"
+     }
+    }
+   }
+  },
+  {
+   "tag": "sg-vless-18",
+   "protocol": "vless-reality",
+   "server": "149.88.107.38",
+   "port": 52014,
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "password": null,
+   "flow": "xtls-rprx-vision",
+   "sni": "cloudflare.com",
+   "fingerprint": "random",
+   "reality": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "network": "tcp",
+   "ws": null,
+   "obfs": null,
+   "source": "radikal",
+   "label": "SG 🇸🇬 | @Raydikalx | 58D54F",
+   "measured": {
+    "kbps": 164,
+    "delay_ms": 570,
+    "passes_ok": 2,
+    "last_check": "2026-12-20T22:34:19"
+   },
+   "exit": {
+    "country": "SG",
+    "city": "Singapore",
+    "ip": "149.88.107.38",
+    "asn": "AS212238 Datacamp Limited"
+   },
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "sg-vless-18",
+    "server": "149.88.107.38",
+    "server_port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "flow": "xtls-rprx-vision",
+    "tls": {
+     "enabled": true,
+     "server_name": "cloudflare.com",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "random"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short_id": "d4b7e8c1a9f2b3e5"
+     }
+    }
+   }
+  },
+  {
+   "tag": "sg-vless-19",
+   "protocol": "vless-reality",
+   "server": "149.88.106.72",
+   "port": 52014,
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "password": null,
+   "flow": "xtls-rprx-vision",
+   "sni": "cloudflare.com",
+   "fingerprint": "random",
+   "reality": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "network": "tcp",
+   "ws": null,
+   "obfs": null,
+   "source": "radikal",
+   "label": "SG 🇸🇬 | @Raydikalx | 55E13E",
+   "measured": {
+    "kbps": 164,
+    "delay_ms": 579,
+    "passes_ok": 2,
+    "last_check": "2026-12-20T22:34:19"
+   },
+   "exit": {
+    "country": "SG",
+    "city": "Singapore",
+    "ip": "149.88.106.72",
+    "asn": "AS212238 Datacamp Limited"
+   },
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "sg-vless-19",
+    "server": "149.88.106.72",
+    "server_port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "flow": "xtls-rprx-vision",
+    "tls": {
+     "enabled": true,
+     "server_name": "cloudflare.com",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "random"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short_id": "d4b7e8c1a9f2b3e5"
+     }
+    }
+   }
+  },
+  {
+   "tag": "sg-vless-20",
+   "protocol": "vless-reality",
+   "server": "178.83.114.106",
+   "port": 52014,
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "password": null,
+   "flow": "xtls-rprx-vision",
+   "sni": "cloudflare.com",
+   "fingerprint": "random",
+   "reality": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "network": "tcp",
+   "ws": null,
+   "obfs": null,
+   "source": "radikal",
+   "label": "SG 🇸🇬 | @Raydikalx | 588D12",
+   "measured": {
+    "kbps": 154,
+    "delay_ms": 548,
+    "passes_ok": 2,
+    "last_check": "2026-12-20T22:34:19"
+   },
+   "exit": {
+    "country": "SG",
+    "city": "Singapore",
+    "ip": "178.93.171.105",
+    "asn": "AS212238 Datacamp Limited"
+   },
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "sg-vless-20",
+    "server": "178.83.114.106",
+    "server_port": 52014,
+    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+    "flow": "xtls-rprx-vision",
+    "tls": {
+     "enabled": true,
+     "server_name": "cloudflare.com",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "random"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+      "short_id": "d4b7e8c1a9f2b3e5"
+     }
+    }
+   }
+  }
+ ]
+}
