@@ -1,0 +1,14 @@
+{
+  "versionCode": 195,
+  "versionName": "1.174",
+  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.174-arm64.apk",
+  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.174-x86.apk",
+  "sha256": "37b9aaf011a23c8320c042576daf74852bbc02af88d597b0143a482dd4ec605e",
+  "sha256_32": "0476858f7a295999684e8b91a3ac70af012f543407f22e1a911ad22a4972b797",
+  "size": 20344762,
+  "size32": 21741495,
+  "minSdk": 24,
+  "nodesUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/nodes.json",
+  "nodesSha": "8462bfd714695ed0a1a9e8fd66a4cd7124a6aaaa319db67b53bea19b3f91bbb0",
+  "notes": "تحديث 1.174 (versionCode 195): أحدث بيلد، وقائمة العقد 80 عقدة."
+}
