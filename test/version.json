@@ -1,14 +1,14 @@
 {
-  "versionCode": 196,
-  "versionName": "1.175",
-  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.175-x86.apk",
-  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.175-x86.apk",
-  "sha256": "f398399d1d0ec3bc2efcd4cf627c63f7cfe0d563403d545a7b4475db6de00ac6",
-  "sha256_32": "f398399d1d0ec3bc2efcd4cf627c63f7cfe0d563403d545a7b4475db6de00ac6",
-  "size": 21741495,
-  "size32": 21741495,
+  "versionCode": 206,
+  "versionName": "1.185",
+  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.185-x86.apk",
+  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.185-x86.apk",
+  "sha256": "055b51b9aa37c03269322b6960b1b94f6f1a0c62044c7513bb1009bf4e7f04e5",
+  "sha256_32": "055b51b9aa37c03269322b6960b1b94f6f1a0c62044c7513bb1009bf4e7f04e5",
+  "size": 21790728,
+  "size32": 21790728,
   "minSdk": 24,
   "nodesUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/nodes.json",
   "nodesSha": "50ba65a6f04a8659f83ed3ba48621af118b7e4b1747d8c1772f9ef24127199df",
-  "notes": "تحديث 1.175: إصلاحات استقرار وأداء، مع قائمة العقد المحدثة (80 عقدة)."
+  "notes": "تحديث 1.185: إصلاح عدّاد البيانات، وإزالة مصادر الفيد القديمة، مع تحسينات إضافية."
 }
