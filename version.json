@@ -1,14 +1,14 @@
 {
-  "versionCode": 206,
-  "versionName": "1.185",
-  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.185-arm64.apk",
-  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.185-x86.apk",
-  "sha256": "cccf7beb58ba9ec28ceccc306aa733f4d93c90a2d8bc897edeb54c253d2ad8a5",
-  "sha256_32": "055b51b9aa37c03269322b6960b1b94f6f1a0c62044c7513bb1009bf4e7f04e5",
+  "versionCode": 207,
+  "versionName": "1.186",
+  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.186-arm64.apk",
+  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.186-x86.apk",
+  "sha256": "54d8a1a76dee344998b1acf8da097d56887a736a05fa4ff5c9305f7aa3460fd1",
+  "sha256_32": "c881018bfbc8eea6d2bc0a4b68e04857a7d4415cf0430cf52de49b7e6820a33e",
   "size": 20348939,
-  "size32": 21790728,
+  "size32": 21794824,
   "minSdk": 24,
-  "nodesUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/nodes.json",
+  "nodesUrl": "https://raw.githubusercontent.com/mhrmhr415-cell/novix-feed-pub/main/nodes.json",
   "nodesSha": "50ba65a6f04a8659f83ed3ba48621af118b7e4b1747d8c1772f9ef24127199df",
-  "notes": "تحديث 1.185: إصلاح عدّاد البيانات، وإزالة مصادر الفيد القديمة، مع تحسينات إضافية."
+  "notes": "Novix 1.186 (versionCode 207). Tunnel counters now come from the core, the server check decides in 15-18 s instead of 25, the network reset runs once at 4 s, the ten measured servers come first, and an update may only be downloaded from github.com or raw.githubusercontent.com."
 }
