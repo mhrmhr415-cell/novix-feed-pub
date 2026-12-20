@@ -10,5 +10,5 @@
   "minSdk": 24,
   "nodesUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/nodes.json",
   "nodesSha": "8462bfd714695ed0a1a9e8fd66a4cd7124a6aaaa319db67b53bea19b3f91bbb0",
-  "notes": "تحديث 1.173 (versionCode 194): أحدث بيلد، وقائمة العقد 80 عقدة."
+  "notes": "تحديث 1.173: إصلاح قراءة حقول العقد (flow/sni/fp/pbk/sid)، وإصلاح مراقب الشبكة وتبديل السيرفر، وDNS عبر النفق."
 }
