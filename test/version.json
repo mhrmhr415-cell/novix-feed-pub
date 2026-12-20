@@ -9,6 +9,6 @@
   "size32": 21741495,
   "minSdk": 24,
   "nodesUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/nodes.json",
-  "nodesSha": "8462bfd714695ed0a1a9e8fd66a4cd7124a6aaaa319db67b53bea19b3f91bbb0",
+  "nodesSha": "1159ba371671970aaf3dd5f1ed55aa777ed807fa3463b9ba014d5b114e132bf2",
   "notes": "تحديث 1.175: إصلاحات استقرار وأداء، مع قائمة العقد المحدثة (80 عقدة)."
 }
