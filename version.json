@@ -1,9 +1,9 @@
 {
-  "versionCode": 139,
-  "versionName": "1.118",
-  "apkUrl": "https://raw.githubusercontent.com/mhrmhr415-cell/novix-feed-pub/main/Novix-1.118-arm64.apk",
-  "sha256": "68cc4c15af4fe3d97146d575086f2fc29b180d8cb6d34fcb48082d91c2b13e04",
-  "size": 20316027,
+  "versionCode": 141,
+  "versionName": "1.120",
+  "apkUrl": "https://raw.githubusercontent.com/mhrmhr415-cell/novix-feed-pub/main/Novix-1.120-arm64.apk",
+  "sha256": "5d16dab889fbaf01c8b028fd5bad402b1fcfe3a25eda627097723a06ab931ffc",
+  "size": 20320123,
   "minSdk": 24,
-  "notes": "Novix 1.118 (versionCode 139). مسار تحديث بدون واجهة للاختبار: novix://update/check و novix://update/download، والنتيجة تظهر في السجل. إعادة المحاولة عند فشل التحقق من sha256 مرة ثانية بعد حذف الملف، مع رسالة واضحة عند الفشل مرتين. بقية إصلاحات 1.117 كما هي."
+  "notes": "Novix 1.120 (versionCode 141). ثلاث اتصالات متوازية لنفس الخادم مع توزيع الفيديو ومواقع التواصل عليها لرفع السرعة. حزمة منع الإغلاق: استثناء توفير البطارية، وإرشاد التشغيل التلقائي حسب الماركة، والعودة بعد إعادة تشغيل الهاتف، وزر إعادة تشغيل في الإشعار. إصلاح انهيار عند اختيار IPv6، وتباعد أطول بين محاولات إعادة الاتصال، ورسالة واضحة عند حجب الشبكة، وإزالة الخوادم المتوقفة."
 }
