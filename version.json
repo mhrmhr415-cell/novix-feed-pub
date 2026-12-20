@@ -1,14 +1,14 @@
 {
-  "versionCode": 166,
-  "versionName": "1.145",
-  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.145-arm64.apk",
-  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.145-x86.apk",
-  "sha256": "fe6d141e418190c3d73936bcc58ac8ec91a4115dc1ed61bd3a65566d531ac9ab",
-  "sha256_32": "80e7545024a4df08516d97ad94078e41217087867e1cd49dd87ed709ee872038",
-  "size": 20328315,
-  "size32": 21729144,
+  "versionCode": 177,
+  "versionName": "1.156",
+  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.156-arm64.apk",
+  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.156-x86.apk",
+  "sha256": "d5818fee7a8a38a11cd0438fec5ed9fe8ccac3211eef5d602d077b39f5178a0f",
+  "sha256_32": "d274d70ffd8f3ce225f917b95de85b9d379a001ce8e675d2b9266c4e4a90db91",
+  "size": 20332411,
+  "size32": 21733240,
   "minSdk": 24,
   "nodesUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/nodes.json",
-  "nodesSha": "922637e5f7266704c71673bb6c98935514df198003256e42556bf5ade849541e",
-  "notes": "تحديث 1.145: إصلاح قراءة قائمة العقد (56 عقدة)، وتحسين اختيار مسار الاتصال، وإصلاح فحص الاتصال قبل REALITY."
+  "nodesSha": "07c30e9a30b96e1bb9c24a5f7888bb60f2fd943b38ea056490d29e33c6cf1c75",
+  "notes": "تحديث 1.156: تحسينات الأداء والاستقرار، مع قائمة عقد محدثة (72 عقدة)."
 }
