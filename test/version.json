@@ -1,14 +1,14 @@
 {
-  "versionCode": 149,
-  "versionName": "1.128",
-  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.128-x86.apk",
-  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.128-x86.apk",
-  "sha256": "ac8c44dc4c9f8d169b3c0216851e0c006c064854a7f2c09d93dd317f25c44275",
-  "sha256_32": "ac8c44dc4c9f8d169b3c0216851e0c006c064854a7f2c09d93dd317f25c44275",
+  "versionCode": 152,
+  "versionName": "1.131",
+  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.131-x86.apk",
+  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.131-x86.apk",
+  "sha256": "8de14d6631c7c07883811f1a54c9ce3eeca788ceb52e2662862c7f3f807cb884",
+  "sha256_32": "8de14d6631c7c07883811f1a54c9ce3eeca788ceb52e2662862c7f3f807cb884",
   "size": 21725048,
   "size32": 21725048,
   "minSdk": 24,
   "nodesUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/nodes.json",
   "nodesSha": "1891b4a70d4884030746a4e00910ca43291d01c9c8318ee8b58c4657bfbb69a5",
-  "notes": "تحديث 1.128: يشمل تحسينات الإصدار السابق مع إصلاحات إضافية."
+  "notes": "تحديث 1.131: النسخة العامة. يشمل تحسينات الإصدار السابق مع إصلاحات إضافية."
 }
