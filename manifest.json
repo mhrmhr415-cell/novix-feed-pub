@@ -1,14 +1,14 @@
 {
-  "versionCode": 155,
-  "versionName": "1.134",
-  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.134-arm64.apk",
-  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.134-x86.apk",
-  "sha256": "2b21f7144de9c21649fc5e9b7a75707f3a5d64a1f286ef145453994e795bb9e7",
-  "sha256_32": "fa44b85371940e8d7d44ef63b1efe07c17ba8b0940746cf5b4a9f832fc2e01c3",
+  "versionCode": 158,
+  "versionName": "1.137",
+  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.137-arm64.apk",
+  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.137-x86.apk",
+  "sha256": "6089f5537076decb7e00e64369fceedbcb5477b03d51af46eaf91bf15c03f4fc",
+  "sha256_32": "cde4ffec832baca86add1742a06f2cffb4f90dc5bf387901619592df612f3dcc",
   "size": 20328315,
   "size32": 21725048,
   "minSdk": 24,
   "nodesUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/nodes.json",
-  "nodesSha": "e64195b4b735acce785473e63757b4034666b2999d73422cde5d0dedda7723ce",
-  "notes": "تحديث 1.134: إصلاح مشكلة قطع الاتصال عند قفل الشاشة، مع تحسينات الإصدار السابق."
+  "nodesSha": "0041fd6c482f24e00f5cf29cd275f03141dee661b37eb2e88489756253c998ba",
+  "notes": "تحديث 1.137: قراءة الفيد من الرابط المباشر أولاً ثم الدومين ثم الاحتياطي، واختيار العقدة بالعنوان، مع إصلاحات إضافية."
 }
