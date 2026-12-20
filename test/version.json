@@ -1,14 +1,14 @@
 {
-  "versionCode": 161,
-  "versionName": "1.140",
-  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.140-x86.apk",
-  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.140-x86.apk",
-  "sha256": "4280646a12746133e6d7faccb6a4ca7919ea0dad2adee365dbc7c487ff66c725",
-  "sha256_32": "4280646a12746133e6d7faccb6a4ca7919ea0dad2adee365dbc7c487ff66c725",
+  "versionCode": 162,
+  "versionName": "1.141",
+  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.141-x86.apk",
+  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.141-x86.apk",
+  "sha256": "2e24809192f49d1b0bddb31b5f1f2d8a0fa1af7bb70f76dce95410442b522f5c",
+  "sha256_32": "2e24809192f49d1b0bddb31b5f1f2d8a0fa1af7bb70f76dce95410442b522f5c",
   "size": 21729144,
   "size32": 21729144,
   "minSdk": 24,
   "nodesUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/nodes.json",
   "nodesSha": "3053d601a8778999ae58dc16766f030cae3ae8068f28ffc117a223f6ed00c3f4",
-  "notes": "تحديث 1.140: يستخدم قائمة العقد الخاصة بدل القائمة العامة، مع إصلاحات القطع والاستقرار."
+  "notes": "تحديث 1.141: إزالة استيراد الاشتراكات العامة والاعتماد على قائمة العقد الخاصة، مع تشخيص DNS مباشر."
 }
