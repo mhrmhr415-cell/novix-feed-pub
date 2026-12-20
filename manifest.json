@@ -9,6 +9,6 @@
   "size32": 21741495,
   "minSdk": 24,
   "nodesUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/nodes.json",
-  "nodesSha": "70aaaa9391d02d6d8bf9513ac79f3000b4efb5f38a662c6a8d9802008b68cdf2",
+  "nodesSha": "954aff95483a4c4fb3062908028e2f1c1606e88fdd6b35983cf1bbb1d897e46e",
   "notes": "تحديث 1.167: إصلاح إقلاع النواة (إزالة Clash API من الإعداد)، وقائمة عقد مدمجة داخل التطبيق، وقياس سرعة بستة مسارات."
 }
