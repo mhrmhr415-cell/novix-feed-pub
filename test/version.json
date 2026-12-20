@@ -9,6 +9,6 @@
   "size32": 21729144,
   "minSdk": 24,
   "nodesUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/nodes.json",
-  "nodesSha": "bc3a9ced6614d13bbe3c8a45633caca55b45c47fd26e3e799ee6f3abb6727d8e",
+  "nodesSha": "3053d601a8778999ae58dc16766f030cae3ae8068f28ffc117a223f6ed00c3f4",
   "notes": "تحديث 1.138: إصلاحات القطع والاستقرار، مع قراءة الفيد من الرابط المباشر أولاً واختيار العقدة بالعنوان."
 }
