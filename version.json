@@ -1,14 +1,14 @@
 {
-  "versionCode": 188,
-  "versionName": "1.167",
-  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.167-arm64.apk",
-  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.167-x86.apk",
-  "sha256": "0be9d36bf521d709fe01257b3099e3cadff966b9f9ea067873701e47b6a8e1fc",
-  "sha256_32": "0c086e6ba81a5a9843096dd519a4a8657be648721fc08691d8707e9cb80aa9c3",
+  "versionCode": 194,
+  "versionName": "1.173",
+  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.173-arm64.apk",
+  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.173-x86.apk",
+  "sha256": "fcb7b3a1523f4b7960e4ba5d5610ba38180d9d775ac65777d467e2b1ea576648",
+  "sha256_32": "cce8c733ca0ac9fc0e96b063bb7287eb90d05a6936ae50b6572aaf1ca9801da4",
   "size": 20340666,
   "size32": 21741495,
   "minSdk": 24,
   "nodesUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/nodes.json",
-  "nodesSha": "954aff95483a4c4fb3062908028e2f1c1606e88fdd6b35983cf1bbb1d897e46e",
-  "notes": "تحديث 1.167: إصلاح إقلاع النواة (إزالة Clash API من الإعداد)، وقائمة عقد مدمجة داخل التطبيق، وقياس سرعة بستة مسارات."
+  "nodesSha": "8462bfd714695ed0a1a9e8fd66a4cd7124a6aaaa319db67b53bea19b3f91bbb0",
+  "notes": "تحديث 1.173 (versionCode 194): أحدث بيلد، وقائمة العقد 80 عقدة."
 }
