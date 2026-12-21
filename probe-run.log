@@ -1,84 +1,77 @@
-probing 80 nodes with 20 workers
-[1/80] us2-reality-61 OK 124ms
-[2/80] us2-reality-52 OK 126ms
-[3/80] us2-reality-25 OK 112ms
-[4/80] us2-reality-34 OK 118ms
-[5/80] us2-reality-7 OK 133ms
-[6/80] us-reality-14 OK 56ms
-[7/80] nl-cda086-46 OK 365ms
-[8/80] us-reality-23 OK 61ms
-[9/80] us-reality-13 OK 66ms
-[10/80] us-reality-53 OK 81ms
-[11/80] us-reality-25 OK 83ms
-[12/80] us-reality-21 OK 55ms
-[13/80] ca-reality-19 OK 93ms
-[14/80] us-reality-12 OK 79ms
-[15/80] us-reality-4 OK 64ms
-[16/80] ca-reality-26 OK 106ms
-[17/80] nl-2d6b68-52 OK 633ms
-[18/80] us-reality-5 OK 60ms
-[19/80] us-reality-51 OK 63ms
-[20/80] gb-reality-0 OK 549ms
-[21/80] us-reality-52 OK 60ms
-[22/80] us-reality-2 OK 134ms
-[23/80] us-reality-1 OK 173ms
-[24/80] us-reality-3 OK 156ms
-[25/80] us-reality-7 OK 147ms
-[26/80] us-reality-9 OK 163ms
-[27/80] sg-432a6c-100 FAIL no response
-[28/80] sg-432a6c-117 FAIL no response
-[29/80] sg-432a6c-89 FAIL no response
-[30/80] sg-432a6c-134 FAIL no response
-[31/80] sg-432a6c-148 FAIL no response
-[32/80] us-reality-15 OK 147ms
-[33/80] sg-432a6c-101 FAIL no response
-[34/80] sg-432a6c-88 FAIL no response
-[35/80] lt-891f0d-55 OK 1204ms
-[36/80] sg-432a6c-68 FAIL no response
-[37/80] lt-891f0d-54 OK 1389ms
-[38/80] nl-1921f4-162 OK 1447ms
-[39/80] xx-reality-38 OK 367ms
-[40/80] xx-reality-37 OK 334ms
-[41/80] xx-reality-44 OK 372ms
-[42/80] xx-reality-56 OK 348ms
-[43/80] xx-reality-45 OK 356ms
-[44/80] xx-reality-36 OK 364ms
-[45/80] xx-reality-54 OK 363ms
-[46/80] xx-reality-47 OK 371ms
-[47/80] xx-reality-30 OK 387ms
-[48/80] xx-reality-31 OK 371ms
-[49/80] nl-1921f4-144 OK 1673ms
-[50/80] xx-reality-50 OK 386ms
-[51/80] ca-reality-22 OK 1154ms
-[52/80] xx-reality-55 OK 357ms
-[53/80] ca-reality-6 OK 100ms
-[54/80] xx-reality-29 OK 390ms
-[55/80] xx-reality-46 OK 398ms
-[56/80] ca-reality-10 OK 111ms
-[57/80] ca-reality-16 OK 126ms
-[58/80] ca-reality-18 OK 84ms
-[59/80] ca-reality-20 OK 117ms
-[60/80] ca-reality-17 OK 111ms
-[61/80] nl-1921f4-125 OK 1671ms
-[62/80] ca-reality-24 OK 138ms
-[63/80] ca-reality-8 OK 131ms
-[64/80] ca-reality-49 OK 113ms
-[65/80] xx-reality-48 OK 370ms
-[66/80] xx-reality-39 OK 366ms
-[67/80] de-reality-27 OK 368ms
-[68/80] de-reality-28 OK 376ms
-[69/80] de-reality-32 OK 382ms
-[70/80] de-reality-34 OK 404ms
-[71/80] de-reality-40 OK 383ms
-[72/80] de-reality-33 OK 353ms
-[73/80] de-reality-41 OK 349ms
-[74/80] de-reality-43 OK 381ms
-[75/80] de-reality-42 OK 384ms
-[76/80] de-reality-35 OK 377ms
-[77/80] us-reality-11 OK 1461ms
-[78/80] lt-891f0d-61 OK 755ms
-[79/80] nl-1921f4-160 OK 1638ms
-[80/80] nl-1921f4-115 OK 1567ms
-alive 72/80 in 3.8s -> working.json
-protocol vless-reality: 72/80 alive, avg 397 ms
-dead: sg-432a6c-100, sg-432a6c-117, sg-432a6c-89, sg-432a6c-134, sg-432a6c-148, sg-432a6c-101, sg-432a6c-88, sg-432a6c-68
+probing 72 nodes with 20 workers
+[1/72] us2-reality-7 OK 174ms
+[2/72] us2-reality-25 OK 163ms
+[3/72] us2-reality-52 OK 167ms
+[4/72] us2-reality-61 OK 185ms
+[5/72] us2-reality-34 OK 172ms
+[6/72] nl-cda086-46 OK 456ms
+[7/72] de-reality-32 OK 460ms
+[8/72] de-reality-35 OK 458ms
+[9/72] de-reality-28 OK 452ms
+[10/72] xx-reality-31 OK 488ms
+[11/72] xx-reality-48 OK 482ms
+[12/72] xx-reality-30 OK 494ms
+[13/72] xx-reality-39 OK 487ms
+[14/72] ca-reality-10 OK 188ms
+[15/72] de-reality-33 OK 452ms
+[16/72] xx-reality-29 OK 492ms
+[17/72] de-reality-40 OK 452ms
+[18/72] xx-reality-46 OK 484ms
+[19/72] ca-reality-24 OK 188ms
+[20/72] de-reality-43 OK 459ms
+[21/72] de-reality-42 OK 457ms
+[22/72] de-reality-34 OK 454ms
+[23/72] ca-reality-16 OK 189ms
+[24/72] de-reality-27 OK 455ms
+[25/72] de-reality-41 OK 458ms
+[26/72] ca-reality-18 OK 193ms
+[27/72] lt-891f0d-55 OK 1008ms
+[28/72] ca-reality-17 OK 230ms
+[29/72] us-reality-14 OK 145ms
+[30/72] us-reality-12 OK 160ms
+[31/72] ca-reality-49 OK 198ms
+[32/72] ca-reality-26 OK 192ms
+[33/72] ca-reality-22 OK 189ms
+[34/72] us-reality-4 OK 145ms
+[35/72] us-reality-5 OK 141ms
+[36/72] us-reality-25 OK 143ms
+[37/72] us-reality-13 OK 145ms
+[38/72] us-reality-52 OK 147ms
+[39/72] ca-reality-6 OK 186ms
+[40/72] us-reality-23 OK 155ms
+[41/72] us-reality-21 OK 150ms
+[42/72] ca-reality-20 OK 640ms
+[43/72] ca-reality-8 OK 650ms
+[44/72] gb-reality-0 OK 40ms
+[45/72] us-reality-9 OK 243ms
+[46/72] us-reality-7 OK 228ms
+[47/72] us-reality-2 OK 215ms
+[48/72] us-reality-3 OK 242ms
+[49/72] us-reality-1 OK 257ms
+[50/72] us-reality-11 OK 246ms
+[51/72] us-reality-15 OK 231ms
+[52/72] vless-176.126.122.121-443 OK 242ms
+[53/72] vless-155.254.35.151-443 OK 461ms
+[54/72] vless-195.123.227.30-4443 OK 554ms
+[55/72] vless-191.217.204.1-443 OK 549ms
+[56/72] vless-153.80.241.249-443 OK 584ms
+[57/72] vless-185.113.10.135-443 OK 489ms
+[58/72] vless-2.26.54.230-443 OK 497ms
+[59/72] vless-188.114.99.137-2083 OK 780ms
+[60/72] nl-1921f4-162 OK 662ms
+[61/72] vless-104.21.0.1-443 OK 590ms
+[62/72] nl-1921f4-125 OK 722ms
+[63/72] nl-1921f4-144 OK 758ms
+[64/72] vless-77.92.157.140-443 OK 875ms
+[65/72] vless-130.193.35.57-9098 FAIL no response
+[66/72] vless-185.16.110.62-443 OK 1189ms
+[67/72] nl-2d6b68-52 OK 1467ms
+[68/72] lt-891f0d-54 OK 2480ms
+[69/72] us-reality-51 OK 3955ms
+[70/72] us-reality-53 OK 4082ms
+[71/72] vless-172.67.159.162-443 OK 3675ms
+[72/72] ca-reality-19 OK 5054ms
+alive 71/72 in 6.1s -> working.json
+protocol vless-reality: 67/68 alive, avg 586 ms
+protocol vless-tls: 4/4 alive, avg 1558 ms
+dead: vless-130.193.35.57-9098
