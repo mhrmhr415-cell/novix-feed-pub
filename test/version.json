@@ -1,14 +1,14 @@
 {
-  "versionCode": 239,
-  "versionName": "1.206.11",
-  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.206.11-arm64.apk",
-  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.206.11-x86.apk",
-  "sha256": "86f813cad988209b92002ac1bd42a909f3a0becb6bba34666688ccc7ec179695",
-  "size": 20369419,
-  "sha256_32": "0dde80e62511a32eebfa7aff01aa09aa5764dbf4eeb9aa8a77d66b84e24d56cf",
-  "size32": 21815304,
+  "versionCode": 171,
+  "versionName": "1.150",
+  "apkUrl": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.150-arm64.apk",
+  "apkUrl32": "https://github.com/mhrmhr415-cell/novix-feed-pub/raw/main/Novix-1.150-x86.apk",
+  "sha256": "387be5e5afc94b6ebb929ba6db63c96ac28eaca4fe1a30b31dfaf0cd81d08e77",
+  "size": 20332411,
+  "sha256_32": "3d332eaf1f5fad54b6035a4602b6839118151fd58fbbeca18b6b091018cbb0d4",
+  "size32": 21733240,
   "minSdk": 24,
   "nodesUrl": "https://raw.githubusercontent.com/mhrmhr415-cell/novix-feed-pub/main/nodes.json",
-  "nodesSha": "b44e0f89ce0e620232647c3048b40ea2a19712b3c4286e7fba2145e00afc009c",
+  "nodesSha": "ad4748530382eeec15d9d7a51608c123f4dce9a13b9dd2294562e58ce19ee80d",
   "notes": "Better connection stability"
 }
