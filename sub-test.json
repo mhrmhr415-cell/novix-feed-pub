@@ -1,0 +1,7 @@
+{
+  "outbounds": [
+    {"type": "hysteria2", "tag": "TEST-SUB-1", "server": "203.0.113.10", "server_port": 443, "password": "subtest", "tls": {"enabled": true, "server_name": "example.com"}},
+    {"type": "vless", "tag": "TEST-SUB-2", "server": "203.0.113.11", "server_port": 443, "uuid": "11111111-2222-3333-4444-555555555551", "tls": {"enabled": true, "server_name": "example.com"}},
+    {"type": "vless", "tag": "TEST-SUB-3", "server": "203.0.113.12", "server_port": 443, "uuid": "11111111-2222-3333-4444-555555555552", "tls": {"enabled": true, "server_name": "example.com"}}
+  ]
+}
