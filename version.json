@@ -9,6 +9,6 @@
   "size32": 21794824,
   "minSdk": 24,
   "nodesUrl": "https://raw.githubusercontent.com/mhrmhr415-cell/novix-feed-pub/main/nodes.json",
-  "nodesSha": "85395f72c513014b4c670b4221577d9d26f7a5005bd6b3ca36eb80099f286f8c",
+  "nodesSha": "8027e62f906c8f57c32218b2ef11334c6e44a1fbaf1634b9d8c7738a9f648327",
   "notes": "Novix 1.186 (versionCode 207). Tunnel counters now come from the core, the server check decides in 15-18 s instead of 25, the network reset runs once at 4 s, the ten measured servers come first, and an update may only be downloaded from github.com or raw.githubusercontent.com."
 }
