@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T01:58:28+0200",
- "round": 5,
+ "generated_at": "2026-12-21T08:14:09+02:00",
+ "round": 6,
  "measurement": "7s sustained window, 3 parallel streams, 100MB cachefly file, real bytes/time, two separate runs, mbps = min of both; threshold 100 Mbps",
  "pattern": "port 52014 + VLESS Reality (uuid 652c1a22-..., pbk JUkCK2CiHZ92...)",
  "sort_order": "diverse block first, sorted by measured mbps desc; then pool-a in team order | 76.9.109 (US-new2) block inserted at the top of the pool-a section",
