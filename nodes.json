@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T23:49:03+0200",
- "round": 4,
+ "generated_at": "2026-12-21T01:58:28+0200",
+ "round": 5,
  "measurement": "7s sustained window, 3 parallel streams, 100MB cachefly file, real bytes/time, two separate runs, mbps = min of both; threshold 100 Mbps",
  "pattern": "port 52014 + VLESS Reality (uuid 652c1a22-..., pbk JUkCK2CiHZ92...)",
  "sort_order": "diverse block first, sorted by measured mbps desc; then pool-a in team order | 76.9.109 (US-new2) block inserted at the top of the pool-a section",
@@ -70,57 +70,12 @@
      }
     }
    },
-   "rank": 1
-  },
-  {
-   "tag": "nl-1921f4-162",
-   "protocol": "vless-reality",
-   "transport": "tcp",
-   "port": 443,
-   "server": "13.141.51.162",
-   "family": "13.141.51",
-   "region": "NL",
-   "family_role": "diverse-primary",
-   "family_rank": -1,
-   "profile": "diverse",
-   "profile_id": "1921f41b",
-   "verified": true,
-   "team_verified": "6/6 China probes, 2 rounds ; REALITY auth true, bytes>0 (team measurement 00:10-00:16 EET)",
-   "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
-   "sni": "55661dt.nl9.hopnode.icu",
-   "fingerprint": "chrome",
-   "reality": {
-    "public-key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
-    "short-id": "e1fe01eaac657173"
+   "rank": 1,
+   "asn": "AS218736",
+   "china": {
+    "chinaz_tcp_3reads": "3/3"
    },
-   "network": "tcp",
-   "cn_reachable": true,
-   "measured": {
-    "mbps": 34.7,
-    "source": "team measurement (mihomo debug + curl + Globalping), not my vantage"
-   },
-   "source": "team passers file 2026-12-21",
-   "singbox_outbound": {
-    "type": "vless",
-    "tag": "nl-1921f4-162",
-    "server": "13.141.51.162",
-    "server_port": 443,
-    "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
-    "tls": {
-     "enabled": true,
-     "server_name": "55661dt.nl9.hopnode.icu",
-     "utls": {
-      "enabled": true,
-      "fingerprint": "chrome"
-     },
-     "reality": {
-      "enabled": true,
-      "public_key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
-      "short_id": "e1fe01eaac657173"
-     }
-    }
-   },
-   "rank": 2
+   "order_group": "default"
   },
   {
    "tag": "lt-891f0d-55",
@@ -170,22 +125,27 @@
      }
     }
    },
-   "rank": 3
+   "rank": 2,
+   "asn": "AS203273",
+   "china": {
+    "chinaz_tcp_3reads": "3/3"
+   },
+   "order_group": "backup"
   },
   {
-   "tag": "nl-1921f4-115",
+   "tag": "nl-1921f4-162",
    "protocol": "vless-reality",
    "transport": "tcp",
    "port": 443,
-   "server": "84.75.64.115",
-   "family": "84.75.64",
+   "server": "13.141.51.162",
+   "family": "13.141.51",
    "region": "NL",
    "family_role": "diverse-primary",
    "family_rank": -1,
    "profile": "diverse",
    "profile_id": "1921f41b",
    "verified": true,
-   "team_verified": "6/6 ; REALITY auth true, bytes>0 (team measurement 00:10-00:16 EET)",
+   "team_verified": "6/6 China probes, 2 rounds ; REALITY auth true, bytes>0 (team measurement 00:10-00:16 EET)",
    "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
    "sni": "55661dt.nl9.hopnode.icu",
    "fingerprint": "chrome",
@@ -196,14 +156,14 @@
    "network": "tcp",
    "cn_reachable": true,
    "measured": {
-    "mbps": 14.8,
+    "mbps": 34.7,
     "source": "team measurement (mihomo debug + curl + Globalping), not my vantage"
    },
    "source": "team passers file 2026-12-21",
    "singbox_outbound": {
     "type": "vless",
-    "tag": "nl-1921f4-115",
-    "server": "84.75.64.115",
+    "tag": "nl-1921f4-162",
+    "server": "13.141.51.162",
     "server_port": 443,
     "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
     "tls": {
@@ -220,159 +180,12 @@
      }
     }
    },
-   "rank": 4
-  },
-  {
-   "tag": "nl-1921f4-125",
-   "protocol": "vless-reality",
-   "transport": "tcp",
-   "port": 443,
-   "server": "164.5.225.125",
-   "family": "164.5.225",
-   "region": "NL",
-   "family_role": "diverse-primary",
-   "family_rank": -1,
-   "profile": "diverse",
-   "profile_id": "1921f41b",
-   "verified": true,
-   "team_verified": "6/6 ; REALITY auth true, bytes>0 (team measurement 00:10-00:16 EET)",
-   "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
-   "sni": "55661dt.nl9.hopnode.icu",
-   "fingerprint": "chrome",
-   "reality": {
-    "public-key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
-    "short-id": "e1fe01eaac657173"
+   "rank": 3,
+   "asn": "AS218736",
+   "china": {
+    "chinaz_tcp_3reads": "3/3"
    },
-   "network": "tcp",
-   "cn_reachable": true,
-   "measured": {
-    "mbps": 13.4,
-    "source": "team measurement (mihomo debug + curl + Globalping), not my vantage"
-   },
-   "source": "team passers file 2026-12-21",
-   "singbox_outbound": {
-    "type": "vless",
-    "tag": "nl-1921f4-125",
-    "server": "164.5.225.125",
-    "server_port": 443,
-    "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
-    "tls": {
-     "enabled": true,
-     "server_name": "55661dt.nl9.hopnode.icu",
-     "utls": {
-      "enabled": true,
-      "fingerprint": "chrome"
-     },
-     "reality": {
-      "enabled": true,
-      "public_key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
-      "short_id": "e1fe01eaac657173"
-     }
-    }
-   },
-   "rank": 5
-  },
-  {
-   "tag": "nl-1921f4-144",
-   "protocol": "vless-reality",
-   "transport": "tcp",
-   "port": 443,
-   "server": "164.5.225.144",
-   "family": "164.5.225",
-   "region": "NL",
-   "family_role": "diverse-primary",
-   "family_rank": -1,
-   "profile": "diverse",
-   "profile_id": "1921f41b",
-   "verified": true,
-   "team_verified": "6/6 ; REALITY auth true, bytes>0 (team measurement 00:10-00:16 EET)",
-   "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
-   "sni": "55661dt.nl9.hopnode.icu",
-   "fingerprint": "chrome",
-   "reality": {
-    "public-key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
-    "short-id": "e1fe01eaac657173"
-   },
-   "network": "tcp",
-   "cn_reachable": true,
-   "measured": {
-    "mbps": 13.0,
-    "source": "team measurement (mihomo debug + curl + Globalping), not my vantage"
-   },
-   "source": "team passers file 2026-12-21",
-   "singbox_outbound": {
-    "type": "vless",
-    "tag": "nl-1921f4-144",
-    "server": "164.5.225.144",
-    "server_port": 443,
-    "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
-    "tls": {
-     "enabled": true,
-     "server_name": "55661dt.nl9.hopnode.icu",
-     "utls": {
-      "enabled": true,
-      "fingerprint": "chrome"
-     },
-     "reality": {
-      "enabled": true,
-      "public_key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
-      "short_id": "e1fe01eaac657173"
-     }
-    }
-   },
-   "rank": 6
-  },
-  {
-   "tag": "sg-432a6c-68",
-   "protocol": "vless-reality",
-   "transport": "tcp",
-   "port": 443,
-   "server": "84.32.23.68",
-   "family": "84.32.23",
-   "region": "SG",
-   "family_role": "diverse-primary",
-   "family_rank": -1,
-   "profile": "diverse",
-   "profile_id": "432a6c28",
-   "verified": true,
-   "team_verified": "8/8 working, 6/6 China on .100 ; REALITY auth true, bytes>0 (team measurement 00:10-00:16 EET)",
-   "uuid": "432a6c28-d3f3-4738-9324-a94141ae01f4",
-   "flow": "xtls-rprx-vision",
-   "sni": "erast-gold.ru",
-   "fingerprint": "chrome",
-   "reality": {
-    "public-key": "mau_6oQC2h4dLiZ1MOmtyusV4bZJqCEDGotNsyY7clE",
-    "short-id": "737ab25e7b629964"
-   },
-   "network": "tcp",
-   "cn_reachable": true,
-   "measured": {
-    "mbps": 11.2,
-    "source": "team measurement (mihomo debug + curl + Globalping), not my vantage"
-   },
-   "source": "team passers file 2026-12-21",
-   "singbox_outbound": {
-    "type": "vless",
-    "tag": "sg-432a6c-68",
-    "server": "84.32.23.68",
-    "server_port": 443,
-    "uuid": "432a6c28-d3f3-4738-9324-a94141ae01f4",
-    "flow": "xtls-rprx-vision",
-    "tls": {
-     "enabled": true,
-     "server_name": "erast-gold.ru",
-     "utls": {
-      "enabled": true,
-      "fingerprint": "chrome"
-     },
-     "reality": {
-      "enabled": true,
-      "public_key": "mau_6oQC2h4dLiZ1MOmtyusV4bZJqCEDGotNsyY7clE",
-      "short_id": "737ab25e7b629964"
-     }
-    }
-   },
-   "rank": 7
+   "order_group": "diverse"
   },
   {
    "tag": "sg-432a6c-100",
@@ -424,7 +237,12 @@
      }
     }
    },
-   "rank": 8
+   "rank": 4,
+   "asn": "AS216444",
+   "china": {
+    "chinaz_tcp_3reads": "3/3"
+   },
+   "order_group": "diverse"
   },
   {
    "tag": "sg-432a6c-101",
@@ -476,59 +294,12 @@
      }
     }
    },
-   "rank": 9
-  },
-  {
-   "tag": "sg-432a6c-117",
-   "protocol": "vless-reality",
-   "transport": "tcp",
-   "port": 443,
-   "server": "84.32.23.117",
-   "family": "84.32.23",
-   "region": "SG",
-   "family_role": "diverse-primary",
-   "family_rank": -1,
-   "profile": "diverse",
-   "profile_id": "432a6c28",
-   "verified": true,
-   "team_verified": "8/8 ; REALITY auth true, bytes>0 (team measurement 00:10-00:16 EET)",
-   "uuid": "432a6c28-d3f3-4738-9324-a94141ae01f4",
-   "flow": "xtls-rprx-vision",
-   "sni": "erast-gold.ru",
-   "fingerprint": "chrome",
-   "reality": {
-    "public-key": "mau_6oQC2h4dLiZ1MOmtyusV4bZJqCEDGotNsyY7clE",
-    "short-id": "737ab25e7b629964"
+   "rank": 5,
+   "asn": "AS216444",
+   "china": {
+    "chinaz_tcp_3reads": "3/3"
    },
-   "network": "tcp",
-   "cn_reachable": true,
-   "measured": {
-    "mbps": 11.2,
-    "source": "team measurement (mihomo debug + curl + Globalping), not my vantage"
-   },
-   "source": "team passers file 2026-12-21",
-   "singbox_outbound": {
-    "type": "vless",
-    "tag": "sg-432a6c-117",
-    "server": "84.32.23.117",
-    "server_port": 443,
-    "uuid": "432a6c28-d3f3-4738-9324-a94141ae01f4",
-    "flow": "xtls-rprx-vision",
-    "tls": {
-     "enabled": true,
-     "server_name": "erast-gold.ru",
-     "utls": {
-      "enabled": true,
-      "fingerprint": "chrome"
-     },
-     "reality": {
-      "enabled": true,
-      "public_key": "mau_6oQC2h4dLiZ1MOmtyusV4bZJqCEDGotNsyY7clE",
-      "short_id": "737ab25e7b629964"
-     }
-    }
-   },
-   "rank": 10
+   "order_group": "diverse"
   },
   {
    "tag": "sg-432a6c-134",
@@ -580,7 +351,12 @@
      }
     }
    },
-   "rank": 11
+   "rank": 6,
+   "asn": "AS216444",
+   "china": {
+    "chinaz_tcp_3reads": "3/3"
+   },
+   "order_group": "diverse"
   },
   {
    "tag": "sg-432a6c-148",
@@ -632,7 +408,12 @@
      }
     }
    },
-   "rank": 12
+   "rank": 7,
+   "asn": "AS216444",
+   "china": {
+    "chinaz_tcp_3reads": "3/3"
+   },
+   "order_group": "diverse"
   },
   {
    "tag": "sg-432a6c-88",
@@ -684,7 +465,181 @@
      }
     }
    },
-   "rank": 13
+   "rank": 8,
+   "asn": "AS216444",
+   "china": {
+    "chinaz_tcp_3reads": "3/3"
+   },
+   "order_group": "diverse"
+  },
+  {
+   "tag": "nl-1921f4-144",
+   "protocol": "vless-reality",
+   "transport": "tcp",
+   "port": 443,
+   "server": "164.5.225.144",
+   "family": "164.5.225",
+   "region": "NL",
+   "family_role": "diverse-primary",
+   "family_rank": -1,
+   "profile": "diverse",
+   "profile_id": "1921f41b",
+   "verified": true,
+   "team_verified": "6/6 ; REALITY auth true, bytes>0 (team measurement 00:10-00:16 EET)",
+   "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
+   "sni": "55661dt.nl9.hopnode.icu",
+   "fingerprint": "chrome",
+   "reality": {
+    "public-key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
+    "short-id": "e1fe01eaac657173"
+   },
+   "network": "tcp",
+   "cn_reachable": true,
+   "measured": {
+    "mbps": 13.0,
+    "source": "team measurement (mihomo debug + curl + Globalping), not my vantage"
+   },
+   "source": "team passers file 2026-12-21",
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "nl-1921f4-144",
+    "server": "164.5.225.144",
+    "server_port": 443,
+    "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
+    "tls": {
+     "enabled": true,
+     "server_name": "55661dt.nl9.hopnode.icu",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "chrome"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
+      "short_id": "e1fe01eaac657173"
+     }
+    }
+   },
+   "rank": 9,
+   "asn": "AS31389",
+   "china": {
+    "chinaz_tcp_3reads": "2/3"
+   },
+   "order_group": "diverse"
+  },
+  {
+   "tag": "sg-432a6c-68",
+   "protocol": "vless-reality",
+   "transport": "tcp",
+   "port": 443,
+   "server": "84.32.23.68",
+   "family": "84.32.23",
+   "region": "SG",
+   "family_role": "diverse-primary",
+   "family_rank": -1,
+   "profile": "diverse",
+   "profile_id": "432a6c28",
+   "verified": true,
+   "team_verified": "8/8 working, 6/6 China on .100 ; REALITY auth true, bytes>0 (team measurement 00:10-00:16 EET)",
+   "uuid": "432a6c28-d3f3-4738-9324-a94141ae01f4",
+   "flow": "xtls-rprx-vision",
+   "sni": "erast-gold.ru",
+   "fingerprint": "chrome",
+   "reality": {
+    "public-key": "mau_6oQC2h4dLiZ1MOmtyusV4bZJqCEDGotNsyY7clE",
+    "short-id": "737ab25e7b629964"
+   },
+   "network": "tcp",
+   "cn_reachable": true,
+   "measured": {
+    "mbps": 11.2,
+    "source": "team measurement (mihomo debug + curl + Globalping), not my vantage"
+   },
+   "source": "team passers file 2026-12-21",
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "sg-432a6c-68",
+    "server": "84.32.23.68",
+    "server_port": 443,
+    "uuid": "432a6c28-d3f3-4738-9324-a94141ae01f4",
+    "flow": "xtls-rprx-vision",
+    "tls": {
+     "enabled": true,
+     "server_name": "erast-gold.ru",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "chrome"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "mau_6oQC2h4dLiZ1MOmtyusV4bZJqCEDGotNsyY7clE",
+      "short_id": "737ab25e7b629964"
+     }
+    }
+   },
+   "rank": 10,
+   "asn": "AS216444",
+   "china": {
+    "chinaz_tcp_3reads": "2/3"
+   },
+   "order_group": "diverse"
+  },
+  {
+   "tag": "sg-432a6c-117",
+   "protocol": "vless-reality",
+   "transport": "tcp",
+   "port": 443,
+   "server": "84.32.23.117",
+   "family": "84.32.23",
+   "region": "SG",
+   "family_role": "diverse-primary",
+   "family_rank": -1,
+   "profile": "diverse",
+   "profile_id": "432a6c28",
+   "verified": true,
+   "team_verified": "8/8 ; REALITY auth true, bytes>0 (team measurement 00:10-00:16 EET)",
+   "uuid": "432a6c28-d3f3-4738-9324-a94141ae01f4",
+   "flow": "xtls-rprx-vision",
+   "sni": "erast-gold.ru",
+   "fingerprint": "chrome",
+   "reality": {
+    "public-key": "mau_6oQC2h4dLiZ1MOmtyusV4bZJqCEDGotNsyY7clE",
+    "short-id": "737ab25e7b629964"
+   },
+   "network": "tcp",
+   "cn_reachable": true,
+   "measured": {
+    "mbps": 11.2,
+    "source": "team measurement (mihomo debug + curl + Globalping), not my vantage"
+   },
+   "source": "team passers file 2026-12-21",
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "sg-432a6c-117",
+    "server": "84.32.23.117",
+    "server_port": 443,
+    "uuid": "432a6c28-d3f3-4738-9324-a94141ae01f4",
+    "flow": "xtls-rprx-vision",
+    "tls": {
+     "enabled": true,
+     "server_name": "erast-gold.ru",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "chrome"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "mau_6oQC2h4dLiZ1MOmtyusV4bZJqCEDGotNsyY7clE",
+      "short_id": "737ab25e7b629964"
+     }
+    }
+   },
+   "rank": 11,
+   "asn": "AS216444",
+   "china": {
+    "chinaz_tcp_3reads": "2/3"
+   },
+   "order_group": "diverse"
   },
   {
    "tag": "sg-432a6c-89",
@@ -736,7 +691,12 @@
      }
     }
    },
-   "rank": 14
+   "rank": 12,
+   "asn": "AS216444",
+   "china": {
+    "chinaz_tcp_3reads": "2/3"
+   },
+   "order_group": "diverse"
   },
   {
    "tag": "lt-891f0d-54",
@@ -786,107 +746,12 @@
      }
     }
    },
-   "rank": 15
-  },
-  {
-   "tag": "lt-891f0d-61",
-   "protocol": "vless-reality",
-   "transport": "tcp",
-   "port": 443,
-   "server": "84.75.64.61",
-   "family": "84.75.64",
-   "region": "LT",
-   "family_role": "diverse-primary",
-   "family_rank": -1,
-   "profile": "diverse",
-   "profile_id": "891f0db1",
-   "verified": true,
-   "team_verified": "3/4 working ; REALITY auth true, bytes>0 (team measurement 00:10-00:16 EET)",
-   "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
-   "sni": "bdc5a0t.lt3.h1clayd.click",
-   "fingerprint": "chrome",
-   "reality": {
-    "public-key": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
-    "short-id": "0b7a02ad3ef5b4e3"
+   "rank": 13,
+   "asn": "AS203273",
+   "china": {
+    "chinaz_tcp_3reads": "2/3"
    },
-   "network": "tcp",
-   "cn_reachable": true,
-   "measured": {
-    "mbps": 6.8,
-    "source": "team measurement (mihomo debug + curl + Globalping), not my vantage"
-   },
-   "source": "team passers file 2026-12-21",
-   "singbox_outbound": {
-    "type": "vless",
-    "tag": "lt-891f0d-61",
-    "server": "84.75.64.61",
-    "server_port": 443,
-    "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
-    "tls": {
-     "enabled": true,
-     "server_name": "bdc5a0t.lt3.h1clayd.click",
-     "utls": {
-      "enabled": true,
-      "fingerprint": "chrome"
-     },
-     "reality": {
-      "enabled": true,
-      "public_key": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
-      "short_id": "0b7a02ad3ef5b4e3"
-     }
-    }
-   },
-   "rank": 16
-  },
-  {
-   "tag": "nl-1921f4-160",
-   "protocol": "vless-reality",
-   "transport": "tcp",
-   "port": 443,
-   "server": "84.75.64.160",
-   "family": "84.75.64",
-   "region": "NL",
-   "family_role": "diverse-primary",
-   "family_rank": -1,
-   "profile": "diverse",
-   "profile_id": "1921f41b",
-   "verified": true,
-   "team_verified": "6/6 - slowest, kept last ; REALITY auth true, bytes>0 (team measurement 00:10-00:16 EET)",
-   "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
-   "sni": "55661dt.nl9.hopnode.icu",
-   "fingerprint": "chrome",
-   "reality": {
-    "public-key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
-    "short-id": "e1fe01eaac657173"
-   },
-   "network": "tcp",
-   "cn_reachable": true,
-   "measured": {
-    "mbps": 4.2,
-    "source": "team measurement (mihomo debug + curl + Globalping), not my vantage"
-   },
-   "source": "team passers file 2026-12-21",
-   "singbox_outbound": {
-    "type": "vless",
-    "tag": "nl-1921f4-160",
-    "server": "84.75.64.160",
-    "server_port": 443,
-    "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
-    "tls": {
-     "enabled": true,
-     "server_name": "55661dt.nl9.hopnode.icu",
-     "utls": {
-      "enabled": true,
-      "fingerprint": "chrome"
-     },
-     "reality": {
-      "enabled": true,
-      "public_key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
-      "short_id": "e1fe01eaac657173"
-     }
-    }
-   },
-   "rank": 17
+   "order_group": "diverse"
   },
   {
    "tag": "nl-2d6b68-52",
@@ -936,7 +801,67 @@
      }
     }
    },
-   "rank": 18
+   "rank": 14,
+   "asn": "AS59711",
+   "china": {
+    "chinaz_tcp_3reads": "2/3"
+   },
+   "order_group": "diverse"
+  },
+  {
+   "tag": "nl-1921f4-125",
+   "protocol": "vless-reality",
+   "transport": "tcp",
+   "port": 443,
+   "server": "164.5.225.125",
+   "family": "164.5.225",
+   "region": "NL",
+   "family_role": "diverse-primary",
+   "family_rank": -1,
+   "profile": "diverse",
+   "profile_id": "1921f41b",
+   "verified": true,
+   "team_verified": "6/6 ; REALITY auth true, bytes>0 (team measurement 00:10-00:16 EET)",
+   "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
+   "sni": "55661dt.nl9.hopnode.icu",
+   "fingerprint": "chrome",
+   "reality": {
+    "public-key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
+    "short-id": "e1fe01eaac657173"
+   },
+   "network": "tcp",
+   "cn_reachable": true,
+   "measured": {
+    "mbps": 13.4,
+    "source": "team measurement (mihomo debug + curl + Globalping), not my vantage"
+   },
+   "source": "team passers file 2026-12-21",
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "nl-1921f4-125",
+    "server": "164.5.225.125",
+    "server_port": 443,
+    "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
+    "tls": {
+     "enabled": true,
+     "server_name": "55661dt.nl9.hopnode.icu",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "chrome"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
+      "short_id": "e1fe01eaac657173"
+     }
+    }
+   },
+   "rank": 15,
+   "asn": "AS31389",
+   "china": {
+    "chinaz_tcp_3reads": "1/3"
+   },
+   "order_group": "diverse"
   },
   {
    "tag": "us2-reality-61",
@@ -1002,7 +927,9 @@
    "profile_id": "652c1a22",
    "verified": true,
    "source": "same panel as pool-a (port 52014 template), new /24 76.9.109.x found in sources",
-   "rank": 19
+   "rank": 16,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "us2-reality-34",
@@ -1068,7 +995,9 @@
    "profile_id": "652c1a22",
    "verified": true,
    "source": "same panel as pool-a (port 52014 template), new /24 76.9.109.x found in sources",
-   "rank": 20
+   "rank": 17,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "us2-reality-25",
@@ -1134,7 +1063,9 @@
    "profile_id": "652c1a22",
    "verified": true,
    "source": "same panel as pool-a (port 52014 template), new /24 76.9.109.x found in sources",
-   "rank": 21
+   "rank": 18,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "us2-reality-7",
@@ -1200,7 +1131,9 @@
    "profile_id": "652c1a22",
    "verified": true,
    "source": "same panel as pool-a (port 52014 template), new /24 76.9.109.x found in sources",
-   "rank": 22
+   "rank": 19,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "us2-reality-52",
@@ -1266,7 +1199,9 @@
    "profile_id": "652c1a22",
    "verified": true,
    "source": "same panel as pool-a (port 52014 template), new /24 76.9.109.x found in sources",
-   "rank": 23
+   "rank": 20,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "gb-reality-0",
@@ -1318,7 +1253,9 @@
      }
     }
    },
-   "rank": 24
+   "rank": 21,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "us-reality-14",
@@ -1380,7 +1317,7 @@
     }
    },
    "team_mbps": 1362,
-   "rank": 25,
+   "rank": 22,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -1393,7 +1330,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "us-reality-13",
@@ -1455,7 +1394,7 @@
     }
    },
    "team_mbps": 1357,
-   "rank": 26,
+   "rank": 23,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -1468,7 +1407,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "us-reality-23",
@@ -1530,7 +1471,7 @@
     }
    },
    "team_mbps": 1322,
-   "rank": 27,
+   "rank": 24,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -1543,7 +1484,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "us-reality-53",
@@ -1605,7 +1548,7 @@
     }
    },
    "team_mbps": 1271,
-   "rank": 28,
+   "rank": 25,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -1618,7 +1561,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "us-reality-25",
@@ -1680,7 +1625,7 @@
     }
    },
    "team_mbps": 1249,
-   "rank": 29,
+   "rank": 26,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -1693,7 +1638,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "us-reality-21",
@@ -1750,7 +1697,7 @@
     }
    },
    "team_mbps": 1167,
-   "rank": 30,
+   "rank": 27,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -1763,7 +1710,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "ca-reality-22",
@@ -1825,7 +1774,7 @@
     }
    },
    "team_mbps": 1112,
-   "rank": 31,
+   "rank": 28,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -1838,7 +1787,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "ca-reality-19",
@@ -1900,7 +1851,7 @@
     }
    },
    "team_mbps": 1021,
-   "rank": 32,
+   "rank": 29,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -1913,7 +1864,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "us-reality-12",
@@ -1975,7 +1928,7 @@
     }
    },
    "team_mbps": 1003,
-   "rank": 33,
+   "rank": 30,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -1988,7 +1941,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "ca-reality-26",
@@ -2050,7 +2005,7 @@
     }
    },
    "team_mbps": 796,
-   "rank": 34,
+   "rank": 31,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -2063,7 +2018,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "us-reality-4",
@@ -2124,7 +2081,7 @@
      }
     }
    },
-   "rank": 35,
+   "rank": 32,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -2137,7 +2094,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "us-reality-5",
@@ -2198,10 +2157,12 @@
      }
     }
    },
-   "rank": 36,
+   "rank": 33,
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "us-reality-51",
@@ -2262,10 +2223,12 @@
      }
     }
    },
-   "rank": 37,
+   "rank": 34,
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "us-reality-52",
@@ -2326,7 +2289,7 @@
      }
     }
    },
-   "rank": 38,
+   "rank": 35,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -2339,7 +2302,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "us-reality-1",
@@ -2400,10 +2365,12 @@
      }
     }
    },
-   "rank": 39,
+   "rank": 36,
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "us-reality-2",
@@ -2464,10 +2431,12 @@
      }
     }
    },
-   "rank": 40,
+   "rank": 37,
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "us-reality-3",
@@ -2528,10 +2497,12 @@
      }
     }
    },
-   "rank": 41,
+   "rank": 38,
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "us-reality-7",
@@ -2592,10 +2563,12 @@
      }
     }
    },
-   "rank": 42,
+   "rank": 39,
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "us-reality-9",
@@ -2656,10 +2629,12 @@
      }
     }
    },
-   "rank": 43,
+   "rank": 40,
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "us-reality-15",
@@ -2720,10 +2695,12 @@
      }
     }
    },
-   "rank": 44,
+   "rank": 41,
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "us-reality-11",
@@ -2784,10 +2761,12 @@
      }
     }
    },
-   "rank": 45,
+   "rank": 42,
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "xx-reality-38",
@@ -2848,10 +2827,12 @@
      }
     }
    },
-   "rank": 46,
+   "rank": 43,
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "xx-reality-44",
@@ -2912,10 +2893,12 @@
      }
     }
    },
-   "rank": 47,
+   "rank": 44,
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "xx-reality-37",
@@ -2976,10 +2959,12 @@
      }
     }
    },
-   "rank": 48,
+   "rank": 45,
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "xx-reality-50",
@@ -3040,10 +3025,12 @@
      }
     }
    },
-   "rank": 49,
+   "rank": 46,
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "xx-reality-56",
@@ -3104,10 +3091,12 @@
      }
     }
    },
-   "rank": 50,
+   "rank": 47,
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "xx-reality-36",
@@ -3168,10 +3157,12 @@
      }
     }
    },
-   "rank": 51,
+   "rank": 48,
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "xx-reality-47",
@@ -3232,10 +3223,12 @@
      }
     }
    },
-   "rank": 52,
+   "rank": 49,
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "xx-reality-45",
@@ -3296,10 +3289,12 @@
      }
     }
    },
-   "rank": 53,
+   "rank": 50,
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "xx-reality-54",
@@ -3360,10 +3355,12 @@
      }
     }
    },
-   "rank": 54,
+   "rank": 51,
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "xx-reality-55",
@@ -3424,10 +3421,12 @@
      }
     }
    },
-   "rank": 55,
+   "rank": 52,
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "xx-reality-30",
@@ -3488,10 +3487,12 @@
      }
     }
    },
-   "rank": 56,
+   "rank": 53,
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "xx-reality-31",
@@ -3552,10 +3553,12 @@
      }
     }
    },
-   "rank": 57,
+   "rank": 54,
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "xx-reality-29",
@@ -3616,10 +3619,12 @@
      }
     }
    },
-   "rank": 58,
+   "rank": 55,
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "xx-reality-46",
@@ -3680,10 +3685,12 @@
      }
     }
    },
-   "rank": 59,
+   "rank": 56,
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "xx-reality-48",
@@ -3744,10 +3751,12 @@
      }
     }
    },
-   "rank": 60,
+   "rank": 57,
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "xx-reality-39",
@@ -3808,10 +3817,12 @@
      }
     }
    },
-   "rank": 61,
+   "rank": 58,
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "ca-reality-6",
@@ -3872,7 +3883,7 @@
      }
     }
    },
-   "rank": 62,
+   "rank": 59,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -3885,7 +3896,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "ca-reality-10",
@@ -3946,7 +3959,7 @@
      }
     }
    },
-   "rank": 63,
+   "rank": 60,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -3959,7 +3972,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "ca-reality-16",
@@ -4020,7 +4035,7 @@
      }
     }
    },
-   "rank": 64,
+   "rank": 61,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -4033,7 +4048,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "ca-reality-20",
@@ -4094,7 +4111,7 @@
      }
     }
    },
-   "rank": 65,
+   "rank": 62,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -4107,7 +4124,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "ca-reality-24",
@@ -4168,7 +4187,7 @@
      }
     }
    },
-   "rank": 66,
+   "rank": 63,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -4181,7 +4200,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "ca-reality-17",
@@ -4242,7 +4263,7 @@
      }
     }
    },
-   "rank": 67,
+   "rank": 64,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -4255,7 +4276,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "ca-reality-18",
@@ -4316,7 +4339,7 @@
      }
     }
    },
-   "rank": 68,
+   "rank": 65,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -4329,7 +4352,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "ca-reality-8",
@@ -4390,7 +4415,7 @@
      }
     }
    },
-   "rank": 69,
+   "rank": 66,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -4403,7 +4428,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "ca-reality-49",
@@ -4464,7 +4491,7 @@
      }
     }
    },
-   "rank": 70,
+   "rank": 67,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -4477,7 +4504,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "de-reality-27",
@@ -4538,7 +4567,7 @@
      }
     }
    },
-   "rank": 71,
+   "rank": 68,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -4551,7 +4580,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "de-reality-28",
@@ -4612,7 +4643,7 @@
      }
     }
    },
-   "rank": 72,
+   "rank": 69,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -4625,7 +4656,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "de-reality-32",
@@ -4686,7 +4719,7 @@
      }
     }
    },
-   "rank": 73,
+   "rank": 70,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -4699,7 +4732,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "de-reality-33",
@@ -4760,7 +4795,7 @@
      }
     }
    },
-   "rank": 74,
+   "rank": 71,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -4773,7 +4808,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "de-reality-34",
@@ -4834,7 +4871,7 @@
      }
     }
    },
-   "rank": 75,
+   "rank": 72,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -4847,7 +4884,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "de-reality-41",
@@ -4908,7 +4947,7 @@
      }
     }
    },
-   "rank": 76,
+   "rank": 73,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -4921,7 +4960,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "de-reality-43",
@@ -4982,7 +5023,7 @@
      }
     }
    },
-   "rank": 77,
+   "rank": 74,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -4995,7 +5036,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "de-reality-42",
@@ -5056,7 +5099,7 @@
      }
     }
    },
-   "rank": 78,
+   "rank": 75,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -5069,7 +5112,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "de-reality-40",
@@ -5130,7 +5175,7 @@
      }
     }
    },
-   "rank": 79,
+   "rank": 76,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -5143,7 +5188,9 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "order_group": "cloudflare-panel"
   },
   {
    "tag": "de-reality-35",
@@ -5204,7 +5251,7 @@
      }
     }
    },
-   "rank": 80,
+   "rank": 77,
    "cn_ping": {
     "ok": 4,
     "total": 4,
@@ -5217,12 +5264,194 @@
    },
    "profile": "pool-a",
    "profile_id": "652c1a22",
-   "verified": true
+   "verified": true,
+   "asn": "AS30088",
+   "china": {
+    "chinaz_tcp_3reads": "2/3"
+   },
+   "order_group": "cloudflare-panel"
+  },
+  {
+   "tag": "nl-1921f4-115",
+   "protocol": "vless-reality",
+   "transport": "tcp",
+   "port": 443,
+   "server": "84.75.64.115",
+   "family": "84.75.64",
+   "region": "NL",
+   "family_role": "diverse-primary",
+   "family_rank": -1,
+   "profile": "diverse",
+   "profile_id": "1921f41b",
+   "verified": true,
+   "team_verified": "6/6 ; REALITY auth true, bytes>0 (team measurement 00:10-00:16 EET)",
+   "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
+   "sni": "55661dt.nl9.hopnode.icu",
+   "fingerprint": "chrome",
+   "reality": {
+    "public-key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
+    "short-id": "e1fe01eaac657173"
+   },
+   "network": "tcp",
+   "cn_reachable": true,
+   "measured": {
+    "mbps": 14.8,
+    "source": "team measurement (mihomo debug + curl + Globalping), not my vantage"
+   },
+   "source": "team passers file 2026-12-21",
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "nl-1921f4-115",
+    "server": "84.75.64.115",
+    "server_port": 443,
+    "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
+    "tls": {
+     "enabled": true,
+     "server_name": "55661dt.nl9.hopnode.icu",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "chrome"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
+      "short_id": "e1fe01eaac657173"
+     }
+    }
+   },
+   "rank": 78,
+   "asn": "AS201907",
+   "china": {
+    "chinaz_tcp_3reads": "0/3"
+   },
+   "order_group": "china-closed"
+  },
+  {
+   "tag": "lt-891f0d-61",
+   "protocol": "vless-reality",
+   "transport": "tcp",
+   "port": 443,
+   "server": "84.75.64.61",
+   "family": "84.75.64",
+   "region": "LT",
+   "family_role": "diverse-primary",
+   "family_rank": -1,
+   "profile": "diverse",
+   "profile_id": "891f0db1",
+   "verified": true,
+   "team_verified": "3/4 working ; REALITY auth true, bytes>0 (team measurement 00:10-00:16 EET)",
+   "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
+   "sni": "bdc5a0t.lt3.h1clayd.click",
+   "fingerprint": "chrome",
+   "reality": {
+    "public-key": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
+    "short-id": "0b7a02ad3ef5b4e3"
+   },
+   "network": "tcp",
+   "cn_reachable": true,
+   "measured": {
+    "mbps": 6.8,
+    "source": "team measurement (mihomo debug + curl + Globalping), not my vantage"
+   },
+   "source": "team passers file 2026-12-21",
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "lt-891f0d-61",
+    "server": "84.75.64.61",
+    "server_port": 443,
+    "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
+    "tls": {
+     "enabled": true,
+     "server_name": "bdc5a0t.lt3.h1clayd.click",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "chrome"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
+      "short_id": "0b7a02ad3ef5b4e3"
+     }
+    }
+   },
+   "rank": 79,
+   "asn": "AS201907",
+   "china": {
+    "chinaz_tcp_3reads": "0/3"
+   },
+   "order_group": "china-closed"
+  },
+  {
+   "tag": "nl-1921f4-160",
+   "protocol": "vless-reality",
+   "transport": "tcp",
+   "port": 443,
+   "server": "84.75.64.160",
+   "family": "84.75.64",
+   "region": "NL",
+   "family_role": "diverse-primary",
+   "family_rank": -1,
+   "profile": "diverse",
+   "profile_id": "1921f41b",
+   "verified": true,
+   "team_verified": "6/6 - slowest, kept last ; REALITY auth true, bytes>0 (team measurement 00:10-00:16 EET)",
+   "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
+   "sni": "55661dt.nl9.hopnode.icu",
+   "fingerprint": "chrome",
+   "reality": {
+    "public-key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
+    "short-id": "e1fe01eaac657173"
+   },
+   "network": "tcp",
+   "cn_reachable": true,
+   "measured": {
+    "mbps": 4.2,
+    "source": "team measurement (mihomo debug + curl + Globalping), not my vantage"
+   },
+   "source": "team passers file 2026-12-21",
+   "singbox_outbound": {
+    "type": "vless",
+    "tag": "nl-1921f4-160",
+    "server": "84.75.64.160",
+    "server_port": 443,
+    "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
+    "tls": {
+     "enabled": true,
+     "server_name": "55661dt.nl9.hopnode.icu",
+     "utls": {
+      "enabled": true,
+      "fingerprint": "chrome"
+     },
+     "reality": {
+      "enabled": true,
+      "public_key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
+      "short_id": "e1fe01eaac657173"
+     }
+    }
+   },
+   "rank": 80,
+   "asn": "AS201907",
+   "china": {
+    "chinaz_tcp_3reads": "0/3"
+   },
+   "order_group": "china-closed"
   }
  ],
  "cn_method": "chinaz TCP scan from China + Globalping ICMP from China probes (Tencent/Alibaba/Unicom)",
  "updated_at": "2026-12-21T00:41:59+0200",
  "note": "diverse candidates removed: TCP-open from China but forwarded 0 bytes (REALITY auth true on 9543 yet no traffic). Only nodes that actually passed data are listed.",
  "added_note": "5 new verified US nodes from a new /24 on the same proven pool-a panel: 76.9.109.25/.34/.7/.52/.61 (port 52014, same uuid/pbk). Each moved 1MB then 100MB x2 runs; exit US Denver GTHost AS30088. Measured 550.8-1149.4 Mbps (my vantage). 75 previous nodes untouched.",
- "new_families_2": "76.9.109.x (US, GTHost) - 5/5 open from China, 5/5 moved data, fastest family measured so far"
+ "new_families_2": "76.9.109.x (US, GTHost) - 5/5 open from China, 5/5 moved data, fastest family measured so far",
+ "default": {
+  "server": "109.66.98.46",
+  "tag": "nl-cda086-46",
+  "reason": "267.3 Mbps measured, chinaz TCP 3/3 from China, outside the 62-node cloudflare.com panel (different SNI/pbk/port), operator AS218736 H1CLOUD (RIPE stat)"
+ },
+ "backup": {
+  "server": "45.88.183.55",
+  "tag": "lt-891f0d-55",
+  "reason": "chinaz 3/3, 22.0 Mbps, operator AS203273 - different operator from the default so one block cannot kill both"
+ },
+ "order": "1 default, 2 backup, rest of the diverse family (chinaz desc then mbps), then the 62 cloudflare-panel nodes in their original order, then the 3 nodes whose TCP is closed from China (AS201907, 0/3)",
+ "china_note": "china.chinaz_tcp_3reads = 3 separate chinaz port scans from China. TCP closed means the node cannot work from China; TCP open does not prove the tunnel opens. The last 3 nodes are 0/3 and will not work from China."
 }
