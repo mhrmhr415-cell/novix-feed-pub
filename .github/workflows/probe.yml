@@ -1,0 +1,51 @@
+name: Node probe (real 204 through every node)
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: node-probe
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install engines
+        run: |
+          set -euo pipefail
+          SB_TAG=$(curl -fsSL https://api.github.com/repos/SagerNet/sing-box/releases/latest | python3 -c "import json,sys;print(json.load(sys.stdin)['tag_name'])")
+          echo "sing-box $SB_TAG"
+          curl -fsSL -o /tmp/sb.tar.gz "https://github.com/SagerNet/sing-box/releases/download/${SB_TAG}/sing-box-${SB_TAG#v}-linux-amd64.tar.gz"
+          tar xzf /tmp/sb.tar.gz -C /tmp
+          sudo mv /tmp/sing-box-*/sing-box /usr/local/bin/sing-box
+          XR_TAG=$(curl -fsSL https://api.github.com/repos/XTLS/Xray-core/releases/latest | python3 -c "import json,sys;print(json.load(sys.stdin)['tag_name'])")
+          echo "xray $XR_TAG"
+          curl -fsSL -o /tmp/xray.zip "https://github.com/XTLS/Xray-core/releases/download/${XR_TAG}/Xray-linux-64.zip"
+          unzip -o -q /tmp/xray.zip -d /tmp/xray
+          sudo mv /tmp/xray/xray /usr/local/bin/xray
+          sing-box version | head -2
+          xray version | head -2
+      - name: Probe nodes
+        env:
+          SINGBOX_BIN: /usr/local/bin/sing-box
+          XRAY_BIN: /usr/local/bin/xray
+        run: |
+          set -o pipefail
+          python3 tools/probe.py --nodes nodes.json --out working.json --workers 20 2>&1 | tee probe-run.log
+      - name: Commit working.json
+        if: always()
+        run: |
+          set +e
+          git config user.email "actions@github.com"
+          git config user.name "novix probe"
+          git add working.json probe-run.log
+          git commit -m "probe: $(date -u +%FT%TZ)"
+          git push
+      - name: Summary
+        if: always()
+        run: |
+          { echo "## Node probe"; echo '```'; tail -60 probe-run.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
