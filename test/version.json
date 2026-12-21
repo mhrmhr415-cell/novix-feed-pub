@@ -9,6 +9,6 @@
   "size32": 21815304,
   "minSdk": 24,
   "nodesUrl": "https://raw.githubusercontent.com/mhrmhr415-cell/novix-feed-pub/main/nodes.json",
-  "nodesSha": "e681b0a7f25ec17546c704ae3576e68f052c5e636f8efa296f134e33d3b12418",
+  "nodesSha": "b44e0f89ce0e620232647c3048b40ea2a19712b3c4286e7fba2145e00afc009c",
   "notes": "Better connection stability"
 }
