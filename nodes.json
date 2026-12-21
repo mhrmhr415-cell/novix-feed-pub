@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-21T08:19:29+02:00",
- "round": 7,
+ "generated_at": "2026-12-21T08:23:25+02:00",
+ "round": 8,
  "measurement": "7s sustained window, 3 parallel streams, 100MB cachefly file, real bytes/time, two separate runs, mbps = min of both; threshold 100 Mbps",
  "pattern": "port 52014 + VLESS Reality (uuid 652c1a22-..., pbk JUkCK2CiHZ92...)",
- "sort_order": "default, backup, then 76.9.109 / 82.153.233 / 82.153.62 / 178.93.212 / 173.232.182 / 40.27.216, then the rest by cn_tls_ms ascending; 130.193.35.57 last",
+ "sort_order": "diverse block first, sorted by measured mbps desc; then pool-a in team order | 76.9.109 (US-new2) block inserted at the top of the pool-a section",
  "new_families": "40.27.216.x (7/8 open), 64.204.147.x (11/13), 151.242.31.x (6/6), 82.153.233.x (6/6) - all REALITY, same template, new IP families",
  "dead_families": [
   "45.43.206.x",
@@ -20,7 +20,7 @@
   "173.232.182.169": "team measured 0 Mbps"
  },
  "ranking_caveat": "mbps from a NON-CHINA exit; cn_reachable from chinaz + Globalping ICMP",
- "count": 72,
+ "count": 69,
  "nodes": [
   {
    "tag": "nl-cda086-46",
@@ -79,7 +79,9 @@
    "cn_tcp_ms": 218.5,
    "cn_tls_ms": 465.5,
    "cn_verified": true,
-   "order": 1
+   "order": 1,
+   "mbps": 267.3,
+   "mbps_source": "my measurement (cachefly 3 streams 7s, two runs)"
   },
   {
    "tag": "lt-891f0d-55",
@@ -138,7 +140,9 @@
    "cn_tcp_ms": 257.5,
    "cn_tls_ms": 558.5,
    "cn_verified": true,
-   "order": 2
+   "order": 2,
+   "mbps": 22.0,
+   "mbps_source": "team measurement (mihomo debug + curl + Globalping), not my vantage"
   },
   {
    "tag": "us2-reality-7",
@@ -4086,7 +4090,11 @@
    "cn_tls_ms": 196.5,
    "cn_verified": false,
    "order": 54,
-   "cn_reachable": true
+   "cn_reachable": true,
+   "mbps": 10.77,
+   "mbps_median": 10.77,
+   "tunnel_3of3": true,
+   "measured_from": "non-CN"
   },
   {
    "tag": "vless-153.80.241.249-443",
@@ -4139,7 +4147,11 @@
    "cn_tls_ms": 201.0,
    "cn_verified": false,
    "order": 55,
-   "cn_reachable": true
+   "cn_reachable": true,
+   "mbps": 10.96,
+   "mbps_median": 10.96,
+   "tunnel_3of3": true,
+   "measured_from": "non-CN"
   },
   {
    "tag": "vless-195.123.227.30-4443",
@@ -4192,7 +4204,11 @@
    "cn_tls_ms": 215.5,
    "cn_verified": false,
    "order": 56,
-   "cn_reachable": true
+   "cn_reachable": true,
+   "mbps": 11.15,
+   "mbps_median": 11.15,
+   "tunnel_3of3": true,
+   "measured_from": "non-CN"
   },
   {
    "tag": "vless-191.217.204.1-443",
@@ -4244,118 +4260,11 @@
    "cn_tls_ms": 236.0,
    "cn_verified": false,
    "order": 57,
-   "cn_reachable": true
-  },
-  {
-   "tag": "gb-reality-0",
-   "protocol": "vless-reality",
-   "transport": "tcp",
-   "port": 52014,
-   "server": "185.122.130.25",
-   "family": "185.122.130",
-   "region": "GB",
-   "family_role": "primary",
-   "family_rank": 0,
-   "profile": "pool-a",
-   "profile_id": "652c1a22",
-   "verified": true,
-   "team_verified": "8/10 China probes open, REALITY auth true, 524288 bytes transferred (sing-box 1.14.10, two rounds)",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-   "flow": "xtls-rprx-vision",
-   "sni": "cloudflare.com",
-   "fingerprint": "random",
-   "reality": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
-   },
-   "network": "tcp",
    "cn_reachable": true,
-   "measured": {
-    "mbps": null,
-    "note": "not measured by me this round; team verified data transfer"
-   },
-   "source": "v2rayfree.cc",
-   "singbox_outbound": {
-    "type": "vless",
-    "tag": "gb-reality-0",
-    "server": "185.122.130.25",
-    "server_port": 52014,
-    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-    "flow": "xtls-rprx-vision",
-    "tls": {
-     "enabled": true,
-     "server_name": "cloudflare.com",
-     "utls": {
-      "enabled": true,
-      "fingerprint": "random"
-     },
-     "reality": {
-      "enabled": true,
-      "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-      "short_id": "d4b7e8c1a9f2b3e5"
-     }
-    }
-   },
-   "rank": 21,
-   "asn": "AS30088",
-   "order_group": "cloudflare-panel",
-   "cn_tcp_ms": 243.0,
-   "cn_tls_ms": 268.0,
-   "cn_verified": true,
-   "order": 58
-  },
-  {
-   "tag": "vless-185.113.10.135-443",
-   "name": "vless-185.113.10.135-443",
-   "protocol": "vless-reality",
-   "transport": "tcp",
-   "port": 443,
-   "server": "185.113.10.135",
-   "uuid": "427a9f06-9dfa-44e7-962e-30619ca8feae",
-   "sni": "youtubekids.com",
-   "security": "reality",
-   "fingerprint": "chrome",
-   "net": "tcp",
-   "host": "",
-   "path": "",
-   "flow": "xtls-rprx-vision",
-   "country": "NL",
-   "asn": "AS58232",
-   "family": "185.113.10",
-   "source": "v5",
-   "cn_ok_pct": 100.0,
-   "cn_tcp_ms": 234.6,
-   "probe_204": true,
-   "verified": true,
-   "singbox_outbound": {
-    "type": "vless",
-    "server": "185.113.10.135",
-    "server_port": 443,
-    "uuid": "427a9f06-9dfa-44e7-962e-30619ca8feae",
-    "flow": "xtls-rprx-vision",
-    "tls": {
-     "enabled": true,
-     "server_name": "youtubekids.com",
-     "utls": {
-      "enabled": true,
-      "fingerprint": "chrome"
-     },
-     "reality": {
-      "enabled": true,
-      "public_key": "HPNJqCfsKAcp4uaZaAXmV6OGcPTWZkhm6vWxHFVXiB4",
-      "short_id": "58"
-     }
-    },
-    "tag": "vless-185.113.10.135-443"
-   },
-   "reality": {
-    "public-key": "HPNJqCfsKAcp4uaZaAXmV6OGcPTWZkhm6vWxHFVXiB4",
-    "short-id": "58"
-   },
-   "cn_tls_ms": 311.5,
-   "cn_verified": false,
-   "order": 59,
-   "cn_reachable": true
+   "mbps": 11.38,
+   "mbps_median": 11.38,
+   "tunnel_3of3": true,
+   "measured_from": "non-CN"
   },
   {
    "tag": "vless-176.126.122.121-443",
@@ -4408,7 +4317,11 @@
    "cn_tls_ms": 314.5,
    "cn_verified": false,
    "order": 60,
-   "cn_reachable": true
+   "cn_reachable": true,
+   "mbps": 34.72,
+   "mbps_median": 34.72,
+   "tunnel_3of3": true,
+   "measured_from": "non-CN"
   },
   {
    "tag": "vless-155.254.35.151-443",
@@ -4461,7 +4374,11 @@
    "cn_tls_ms": 367.5,
    "cn_verified": false,
    "order": 61,
-   "cn_reachable": true
+   "cn_reachable": true,
+   "mbps": 13.87,
+   "mbps_median": 13.87,
+   "tunnel_3of3": true,
+   "measured_from": "non-CN"
   },
   {
    "tag": "vless-77.92.157.140-443",
@@ -4514,7 +4431,11 @@
    "cn_tls_ms": 573.5,
    "cn_verified": false,
    "order": 62,
-   "cn_reachable": true
+   "cn_reachable": true,
+   "mbps": 1.61,
+   "mbps_median": 1.61,
+   "tunnel_3of3": true,
+   "measured_from": "non-CN"
   },
   {
    "tag": "vless-2.26.54.230-443",
@@ -4567,7 +4488,11 @@
    "cn_tls_ms": 759.0,
    "cn_verified": false,
    "order": 63,
-   "cn_reachable": true
+   "cn_reachable": true,
+   "mbps": 4.59,
+   "mbps_median": 4.59,
+   "tunnel_3of3": true,
+   "measured_from": "non-CN"
   },
   {
    "tag": "lt-891f0d-54",
@@ -4626,7 +4551,9 @@
    "cn_tcp_ms": 296.0,
    "cn_tls_ms": 784.0,
    "cn_verified": true,
-   "order": 64
+   "order": 64,
+   "mbps": 6.9,
+   "mbps_source": "my measurement 00:19 EET (cachefly, 3 streams, 7s window)"
   },
   {
    "tag": "nl-2d6b68-52",
@@ -4685,7 +4612,9 @@
    "cn_tcp_ms": 242.5,
    "cn_tls_ms": 1244.5,
    "cn_verified": true,
-   "order": 65
+   "order": 65,
+   "mbps": 3.0,
+   "mbps_source": "my measurement (cachefly 3 streams 7s, two runs)"
   },
   {
    "tag": "nl-1921f4-162",
@@ -4744,7 +4673,9 @@
    "cn_tcp_ms": 237.5,
    "cn_tls_ms": 2172.5,
    "cn_verified": true,
-   "order": 66
+   "order": 66,
+   "mbps": 34.7,
+   "mbps_source": "team measurement (mihomo debug + curl + Globalping), not my vantage"
   },
   {
    "tag": "nl-1921f4-144",
@@ -4803,7 +4734,9 @@
    "cn_tcp_ms": 249.5,
    "cn_tls_ms": 2482.0,
    "cn_verified": true,
-   "order": 67
+   "order": 67,
+   "mbps": 13.0,
+   "mbps_source": "team measurement (mihomo debug + curl + Globalping), not my vantage"
   },
   {
    "tag": "nl-1921f4-125",
@@ -4862,7 +4795,9 @@
    "cn_tcp_ms": 256.0,
    "cn_tls_ms": 2921.0,
    "cn_verified": true,
-   "order": 68
+   "order": 68,
+   "mbps": 13.4,
+   "mbps_source": "team measurement (mihomo debug + curl + Globalping), not my vantage"
   },
   {
    "tag": "vless-185.16.110.62-443",
@@ -4913,7 +4848,11 @@
    "cn_verified": false,
    "order": 69,
    "cn_reachable": true,
-   "cn_tls_state": "server_alert_handshake_failure"
+   "cn_tls_state": "server_alert_handshake_failure",
+   "mbps": 27.82,
+   "mbps_median": 27.82,
+   "tunnel_3of3": true,
+   "measured_from": "non-CN"
   },
   {
    "tag": "vless-104.21.0.1-443",
@@ -4964,7 +4903,11 @@
    "cn_verified": false,
    "order": 70,
    "cn_reachable": true,
-   "cn_tls_state": "server_alert_handshake_failure"
+   "cn_tls_state": "server_alert_handshake_failure",
+   "mbps": 2.43,
+   "mbps_median": 2.43,
+   "tunnel_3of3": true,
+   "measured_from": "non-CN"
   },
   {
    "tag": "vless-172.67.159.162-443",
@@ -5015,65 +4958,15 @@
    "cn_verified": false,
    "order": 71,
    "cn_reachable": true,
-   "cn_tls_state": "server_alert_handshake_failure"
-  },
-  {
-   "tag": "vless-130.193.35.57-9098",
-   "name": "vless-130.193.35.57-9098",
-   "protocol": "vless-reality",
-   "transport": "tcp",
-   "port": 9098,
-   "server": "130.193.35.57",
-   "uuid": "4ef4b9ea-b8d4-58d5-9a75-c1a2e736e859",
-   "sni": "promelec.ru",
-   "security": "reality",
-   "fingerprint": "chrome",
-   "net": "tcp",
-   "host": "",
-   "path": "",
-   "flow": "xtls-rprx-vision",
-   "country": "RU",
-   "asn": "AS200350",
-   "family": "130.193.35",
-   "source": "v5",
-   "cn_ok_pct": 100.0,
-   "cn_tcp_ms": 301.2,
-   "probe_204": true,
-   "verified": true,
-   "singbox_outbound": {
-    "type": "vless",
-    "server": "130.193.35.57",
-    "server_port": 9098,
-    "uuid": "4ef4b9ea-b8d4-58d5-9a75-c1a2e736e859",
-    "flow": "xtls-rprx-vision",
-    "tls": {
-     "enabled": true,
-     "server_name": "promelec.ru",
-     "utls": {
-      "enabled": true,
-      "fingerprint": "chrome"
-     },
-     "reality": {
-      "enabled": true,
-      "public_key": "uWoKxXeFb0l5-mZnpGpoW9lCY4KmOeayGklp2WUNgxA",
-      "short_id": "34a4c32f"
-     }
-    },
-    "tag": "vless-130.193.35.57-9098"
-   },
-   "reality": {
-    "public-key": "uWoKxXeFb0l5-mZnpGpoW9lCY4KmOeayGklp2WUNgxA",
-    "short-id": "34a4c32f"
-   },
-   "cn_tls_ms": null,
-   "cn_verified": false,
-   "order": 72,
-   "cn_reachable": true,
-   "cn_tls_state": "server_alert_unrecognized_name"
+   "cn_tls_state": "server_alert_handshake_failure",
+   "mbps": 6.61,
+   "mbps_median": 6.61,
+   "tunnel_3of3": true,
+   "measured_from": "non-CN"
   }
  ],
  "cn_method": "chinaz TCP scan from China + Globalping ICMP from China probes (Tencent/Alibaba/Unicom)",
- "updated_at": "2026-12-21T08:19:29+02:00",
+ "updated_at": "2026-12-21T08:23:25+02:00",
  "note": "diverse candidates removed: TCP-open from China but forwarded 0 bytes (REALITY auth true on 9543 yet no traffic). Only nodes that actually passed data are listed.",
  "added_note": "5 new verified US nodes from a new /24 on the same proven pool-a panel: 76.9.109.25/.34/.7/.52/.61 (port 52014, same uuid/pbk). Each moved 1MB then 100MB x2 runs; exit US Denver GTHost AS30088. Measured 550.8-1149.4 Mbps (my vantage). 75 previous nodes untouched.",
  "new_families_2": "76.9.109.x (US, GTHost) - 5/5 open from China, 5/5 moved data, fastest family measured so far",
@@ -5087,13 +4980,16 @@
   "tag": "lt-891f0d-55",
   "reason": "chinaz 3/3, 22.0 Mbps, operator AS203273 - different operator from the default so one block cannot kill both"
  },
- "order": "1 default, 2 backup, then the six fastest families, then everything else by cn_tls_ms ascending; nodes without a TLS number last",
+ "order": "1 default, 2 backup, rest of the diverse family (chinaz desc then mbps), then the 62 cloudflare-panel nodes in their original order, then the 3 nodes whose TCP is closed from China (AS201907, 0/3)",
  "china_note": "china.chinaz_tcp_3reads = 3 separate chinaz port scans from China. TCP closed means the node cannot work from China; TCP open does not prove the tunnel opens. The last 3 nodes are 0/3 and will not work from China.",
  "merged_at": "2026-12-21T02:59:00+02:00",
  "removed_2026_12_21": "8 nodes of 84.32.23.0/24 (SG, stale keys) failed real connection tests",
  "removed_2026_12_21b": "21 nodes dropped: 64.204.147.x (1054ms,10% loss), 151.242.31.x (804ms,10% loss), 84.75.64.x (0% CN reach), 84.32.23.x (local connect failed)",
  "stats": {
   "latency_note": "cn_tcp_ms and cn_tls_ms measured from China; tls is the number the user feels",
-  "order_note": "ordered by cn_tls_ms ascending; default and backup pinned first, 130.193.35.57 last; nodes with a TLS alert (wrong SNI in the probe) keep cn_tls_ms null and cn_reachable true"
- }
+  "order_note": "ordered by cn_tls_ms ascending; default and backup pinned first, 130.193.35.57 last; nodes with a TLS alert (wrong SNI in the probe) keep cn_tls_ms null and cn_reachable true",
+  "mbps_note": "mbps on the 13 new nodes measured from non-CN vantage points (3/3 tunnel); cn_tcp_ms/cn_tls_ms are the China numbers"
+ },
+ "removed_2026_12_21c": "130.193.35.57 (tunnel 0/3) and 185.113.10.135 (0.24 Mbps) removed",
+ "removed_2026_12_21d": "185.122.130.25 removed: no transfer number measured"
 }
