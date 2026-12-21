@@ -1,63 +1,31 @@
 {
- "generated_at": "2026-12-21T13:20:25+00:00",
+ "generated_at": "2026-12-21T15:04:48+00:00",
  "source": "nodes.json",
- "total": 84,
- "alive": 82,
- "elapsed_s": 8.4,
+ "total": 69,
+ "alive": 65,
+ "elapsed_s": 10.4,
  "by_protocol": {
   "vless-reality": {
-   "total": 62,
-   "alive": 60,
-   "avg_latency_ms": 561
-  },
-  "vmess": {
-   "total": 12,
-   "alive": 12,
-   "avg_latency_ms": 539
-  },
-  "vless": {
-   "total": 6,
-   "alive": 6,
-   "avg_latency_ms": 627
+   "total": 65,
+   "alive": 62,
+   "avg_latency_ms": 840
   },
   "vless-tls": {
    "total": 4,
-   "alive": 4,
-   "avg_latency_ms": 3096
+   "alive": 3,
+   "avg_latency_ms": 2949
   }
  },
  "nodes": [
   {
-   "tag": "us-reality-51",
-   "server": "173.232.182.88",
+   "tag": "us-reality-14",
+   "server": "173.232.182.61",
    "port": 52014,
    "protocol": "vless-reality",
    "region": "US",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 132,
-   "error": null
-  },
-  {
-   "tag": "us-reality-21",
-   "server": "173.232.182.160",
-   "port": 52014,
-   "protocol": "vless-reality",
-   "region": "US",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 133,
-   "error": null
-  },
-  {
-   "tag": "us-reality-52",
-   "server": "173.232.182.16",
-   "port": 52014,
-   "protocol": "vless-reality",
-   "region": "US",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 133,
+   "latency_ms": 96,
    "error": null
   },
   {
@@ -68,7 +36,29 @@
    "region": "US",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 137,
+   "latency_ms": 97,
+   "error": null
+  },
+  {
+   "tag": "us-reality-51",
+   "server": "173.232.182.88",
+   "port": 52014,
+   "protocol": "vless-reality",
+   "region": "US",
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 98,
+   "error": null
+  },
+  {
+   "tag": "us-reality-21",
+   "server": "173.232.182.160",
+   "port": 52014,
+   "protocol": "vless-reality",
+   "region": "US",
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 101,
    "error": null
   },
   {
@@ -79,51 +69,18 @@
    "region": "US",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 139,
+   "latency_ms": 103,
    "error": null
   },
   {
-   "tag": "us-reality-5",
-   "server": "173.232.182.79",
+   "tag": "us-reality-52",
+   "server": "173.232.182.16",
    "port": 52014,
    "protocol": "vless-reality",
    "region": "US",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 139,
-   "error": null
-  },
-  {
-   "tag": "us-reality-23",
-   "server": "173.232.182.70",
-   "port": 52014,
-   "protocol": "vless-reality",
-   "region": "US",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 139,
-   "error": null
-  },
-  {
-   "tag": "us-reality-53",
-   "server": "173.232.182.133",
-   "port": 52014,
-   "protocol": "vless-reality",
-   "region": "US",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 146,
-   "error": null
-  },
-  {
-   "tag": "us-reality-13",
-   "server": "173.232.182.115",
-   "port": 52014,
-   "protocol": "vless-reality",
-   "region": "US",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 147,
+   "latency_ms": 103,
    "error": null
   },
   {
@@ -134,18 +91,40 @@
    "region": "US",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 148,
+   "latency_ms": 106,
    "error": null
   },
   {
-   "tag": "us-reality-14",
-   "server": "173.232.182.61",
+   "tag": "us-reality-53",
+   "server": "173.232.182.133",
    "port": 52014,
    "protocol": "vless-reality",
    "region": "US",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 150,
+   "latency_ms": 106,
+   "error": null
+  },
+  {
+   "tag": "us-reality-13",
+   "server": "173.232.182.115",
+   "port": 52014,
+   "protocol": "vless-reality",
+   "region": "US",
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 108,
+   "error": null
+  },
+  {
+   "tag": "us-reality-23",
+   "server": "173.232.182.70",
+   "port": 52014,
+   "protocol": "vless-reality",
+   "region": "US",
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 108,
    "error": null
   },
   {
@@ -156,18 +135,7 @@
    "region": "US",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 164,
-   "error": null
-  },
-  {
-   "tag": "us2-reality-25",
-   "server": "76.9.109.25",
-   "port": 52014,
-   "protocol": "vless-reality",
-   "region": "US",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 167,
+   "latency_ms": 176,
    "error": null
   },
   {
@@ -178,18 +146,7 @@
    "region": "US",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 168,
-   "error": null
-  },
-  {
-   "tag": "us2-reality-52",
-   "server": "76.9.109.52",
-   "port": 52014,
-   "protocol": "vless-reality",
-   "region": "US",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 172,
+   "latency_ms": 181,
    "error": null
   },
   {
@@ -200,18 +157,29 @@
    "region": "US",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 173,
+   "latency_ms": 184,
    "error": null
   },
   {
-   "tag": "ca-reality-22",
-   "server": "178.93.212.232",
+   "tag": "us2-reality-52",
+   "server": "76.9.109.52",
    "port": 52014,
    "protocol": "vless-reality",
-   "region": "CA",
+   "region": "US",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 178,
+   "latency_ms": 185,
+   "error": null
+  },
+  {
+   "tag": "us2-reality-25",
+   "server": "76.9.109.25",
+   "port": 52014,
+   "protocol": "vless-reality",
+   "region": "US",
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 194,
    "error": null
   },
   {
@@ -222,18 +190,7 @@
    "region": "CA",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 179,
-   "error": null
-  },
-  {
-   "tag": "ca-reality-24",
-   "server": "178.93.212.88",
-   "port": 52014,
-   "protocol": "vless-reality",
-   "region": "CA",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 180,
+   "latency_ms": 196,
    "error": null
   },
   {
@@ -244,84 +201,7 @@
    "region": "CA",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 182,
-   "error": null
-  },
-  {
-   "tag": "ca-reality-8",
-   "server": "178.93.212.16",
-   "port": 52014,
-   "protocol": "vless-reality",
-   "region": "CA",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 182,
-   "error": null
-  },
-  {
-   "tag": "ca-reality-6",
-   "server": "178.93.212.142",
-   "port": 52014,
-   "protocol": "vless-reality",
-   "region": "CA",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 183,
-   "error": null
-  },
-  {
-   "tag": "ca-reality-17",
-   "server": "178.93.212.70",
-   "port": 52014,
-   "protocol": "vless-reality",
-   "region": "CA",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 183,
-   "error": null
-  },
-  {
-   "tag": "ca-reality-10",
-   "server": "178.93.212.223",
-   "port": 52014,
-   "protocol": "vless-reality",
-   "region": "CA",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 184,
-   "error": null
-  },
-  {
-   "tag": "ca-reality-16",
-   "server": "178.93.212.160",
-   "port": 52014,
-   "protocol": "vless-reality",
-   "region": "CA",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 184,
-   "error": null
-  },
-  {
-   "tag": "ca-reality-49",
-   "server": "178.93.212.7",
-   "port": 52014,
-   "protocol": "vless-reality",
-   "region": "CA",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 185,
-   "error": null
-  },
-  {
-   "tag": "ca-reality-19",
-   "server": "178.93.212.61",
-   "port": 52014,
-   "protocol": "vless-reality",
-   "region": "CA",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 187,
+   "latency_ms": 196,
    "error": null
   },
   {
@@ -332,12 +212,100 @@
    "region": "CA",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 188,
+   "latency_ms": 196,
    "error": null
   },
   {
-   "tag": "us-reality-3",
-   "server": "40.27.216.16",
+   "tag": "us-reality-7",
+   "server": "40.27.216.34",
+   "port": 52014,
+   "protocol": "vless-reality",
+   "region": "US",
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 197,
+   "error": null
+  },
+  {
+   "tag": "ca-reality-10",
+   "server": "178.93.212.223",
+   "port": 52014,
+   "protocol": "vless-reality",
+   "region": "CA",
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 200,
+   "error": null
+  },
+  {
+   "tag": "ca-reality-16",
+   "server": "178.93.212.160",
+   "port": 52014,
+   "protocol": "vless-reality",
+   "region": "CA",
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 201,
+   "error": null
+  },
+  {
+   "tag": "us-reality-11",
+   "server": "40.27.216.25",
+   "port": 52014,
+   "protocol": "vless-reality",
+   "region": "US",
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 201,
+   "error": null
+  },
+  {
+   "tag": "ca-reality-24",
+   "server": "178.93.212.88",
+   "port": 52014,
+   "protocol": "vless-reality",
+   "region": "CA",
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 202,
+   "error": null
+  },
+  {
+   "tag": "ca-reality-17",
+   "server": "178.93.212.70",
+   "port": 52014,
+   "protocol": "vless-reality",
+   "region": "CA",
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 202,
+   "error": null
+  },
+  {
+   "tag": "ca-reality-6",
+   "server": "178.93.212.142",
+   "port": 52014,
+   "protocol": "vless-reality",
+   "region": "CA",
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 205,
+   "error": null
+  },
+  {
+   "tag": "ca-reality-49",
+   "server": "178.93.212.7",
+   "port": 52014,
+   "protocol": "vless-reality",
+   "region": "CA",
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 206,
+   "error": null
+  },
+  {
+   "tag": "us-reality-2",
+   "server": "40.27.216.70",
    "port": 52014,
    "protocol": "vless-reality",
    "region": "US",
@@ -354,18 +322,7 @@
    "region": "US",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 226,
-   "error": null
-  },
-  {
-   "tag": "us-reality-2",
-   "server": "40.27.216.70",
-   "port": 52014,
-   "protocol": "vless-reality",
-   "region": "US",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 228,
+   "latency_ms": 224,
    "error": null
   },
   {
@@ -376,29 +333,7 @@
    "region": "US",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 230,
-   "error": null
-  },
-  {
-   "tag": "us-reality-11",
-   "server": "40.27.216.25",
-   "port": 52014,
-   "protocol": "vless-reality",
-   "region": "US",
-   "engine": "sing-box",
-   "verified": true,
    "latency_ms": 231,
-   "error": null
-  },
-  {
-   "tag": "vless-176.126.122.121-443",
-   "server": "176.126.122.121",
-   "port": 443,
-   "protocol": "vless-reality",
-   "region": null,
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 237,
    "error": null
   },
   {
@@ -409,73 +344,18 @@
    "region": "US",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 237,
+   "latency_ms": 232,
    "error": null
   },
   {
-   "tag": "us-reality-7",
-   "server": "40.27.216.34",
+   "tag": "us-reality-3",
+   "server": "40.27.216.16",
    "port": 52014,
    "protocol": "vless-reality",
    "region": "US",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 242,
-   "error": null
-  },
-  {
-   "tag": "vmess-87.83.235.6-11371",
-   "server": "87.83.235.6",
-   "port": "11371",
-   "protocol": "vmess",
-   "region": "EG",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 436,
-   "error": null
-  },
-  {
-   "tag": "vmess-87.83.235.15-11371",
-   "server": "87.83.235.15",
-   "port": "11371",
-   "protocol": "vmess",
-   "region": "EG",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 440,
-   "error": null
-  },
-  {
-   "tag": "vmess-87.83.235.8-1270",
-   "server": "87.83.235.8",
-   "port": "1270",
-   "protocol": "vmess",
-   "region": "EG",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 441,
-   "error": null
-  },
-  {
-   "tag": "vless-87.83.235.16-52014",
-   "server": "87.83.235.16",
-   "port": "52014",
-   "protocol": "vless",
-   "region": "EG",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 443,
-   "error": null
-  },
-  {
-   "tag": "de-reality-33",
-   "server": "82.153.62.188",
-   "port": 52014,
-   "protocol": "vless-reality",
-   "region": "DE",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 450,
+   "latency_ms": 307,
    "error": null
   },
   {
@@ -486,7 +366,7 @@
    "region": "DE",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 452,
+   "latency_ms": 425,
    "error": null
   },
   {
@@ -497,51 +377,7 @@
    "region": "DE",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 454,
-   "error": null
-  },
-  {
-   "tag": "de-reality-41",
-   "server": "82.153.62.143",
-   "port": 52014,
-   "protocol": "vless-reality",
-   "region": "DE",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 454,
-   "error": null
-  },
-  {
-   "tag": "de-reality-28",
-   "server": "82.153.62.161",
-   "port": 52014,
-   "protocol": "vless-reality",
-   "region": "DE",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 455,
-   "error": null
-  },
-  {
-   "tag": "de-reality-43",
-   "server": "82.153.62.43",
-   "port": 52014,
-   "protocol": "vless-reality",
-   "region": "DE",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 457,
-   "error": null
-  },
-  {
-   "tag": "de-reality-40",
-   "server": "82.153.62.16",
-   "port": 52014,
-   "protocol": "vless-reality",
-   "region": "DE",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 458,
+   "latency_ms": 431,
    "error": null
   },
   {
@@ -552,7 +388,18 @@
    "region": "DE",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 463,
+   "latency_ms": 432,
+   "error": null
+  },
+  {
+   "tag": "de-reality-40",
+   "server": "82.153.62.16",
+   "port": 52014,
+   "protocol": "vless-reality",
+   "region": "DE",
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 434,
    "error": null
   },
   {
@@ -563,51 +410,40 @@
    "region": "DE",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 466,
+   "latency_ms": 435,
    "error": null
   },
   {
-   "tag": "de-reality-27",
-   "server": "82.153.62.34",
+   "tag": "de-reality-33",
+   "server": "82.153.62.188",
    "port": 52014,
    "protocol": "vless-reality",
    "region": "DE",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 468,
+   "latency_ms": 440,
    "error": null
   },
   {
-   "tag": "xx-reality-46",
-   "server": "82.153.233.79",
+   "tag": "de-reality-41",
+   "server": "82.153.62.143",
    "port": 52014,
    "protocol": "vless-reality",
-   "region": "CH",
+   "region": "DE",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 473,
+   "latency_ms": 441,
    "error": null
   },
   {
-   "tag": "xx-reality-29",
-   "server": "82.153.233.25",
+   "tag": "de-reality-43",
+   "server": "82.153.62.43",
    "port": 52014,
    "protocol": "vless-reality",
-   "region": "CH",
+   "region": "DE",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 478,
-   "error": null
-  },
-  {
-   "tag": "xx-reality-39",
-   "server": "82.153.233.70",
-   "port": 52014,
-   "protocol": "vless-reality",
-   "region": "CH",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 479,
+   "latency_ms": 448,
    "error": null
   },
   {
@@ -618,29 +454,7 @@
    "region": "CH",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 487,
-   "error": null
-  },
-  {
-   "tag": "xx-reality-30",
-   "server": "82.153.233.16",
-   "port": 52014,
-   "protocol": "vless-reality",
-   "region": "CH",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 494,
-   "error": null
-  },
-  {
-   "tag": "vless-155.254.35.151-443",
-   "server": "155.254.35.151",
-   "port": 443,
-   "protocol": "vless-reality",
-   "region": null,
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 504,
+   "latency_ms": 452,
    "error": null
   },
   {
@@ -651,62 +465,84 @@
    "region": "CH",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 505,
+   "latency_ms": 453,
    "error": null
   },
   {
-   "tag": "vmess-82.22.99.6-11371",
-   "server": "82.22.99.6",
-   "port": "11371",
-   "protocol": "vmess",
-   "region": "BG",
+   "tag": "xx-reality-30",
+   "server": "82.153.233.16",
+   "port": 52014,
+   "protocol": "vless-reality",
+   "region": "CH",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 514,
+   "latency_ms": 454,
    "error": null
   },
   {
-   "tag": "vmess-82.22.99.15-11371",
-   "server": "82.22.99.15",
-   "port": "11371",
-   "protocol": "vmess",
-   "region": "BG",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 516,
-   "error": null
-  },
-  {
-   "tag": "vless-82.22.99.7-52014",
-   "server": "82.22.99.7",
-   "port": "52014",
-   "protocol": "vless",
-   "region": "BG",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 536,
-   "error": null
-  },
-  {
-   "tag": "vless-195.123.227.30-4443",
-   "server": "195.123.227.30",
-   "port": 4443,
+   "tag": "vless-155.254.35.151-443",
+   "server": "155.254.35.151",
+   "port": 443,
    "protocol": "vless-reality",
    "region": null,
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 540,
+   "latency_ms": 454,
    "error": null
   },
   {
-   "tag": "vmess-79.176.255.15-11371",
-   "server": "79.176.255.15",
-   "port": "11371",
-   "protocol": "vmess",
-   "region": "IL",
+   "tag": "vless-2.26.54.230-443",
+   "server": "2.26.54.230",
+   "port": 443,
+   "protocol": "vless-reality",
+   "region": null,
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 548,
+   "latency_ms": 454,
+   "error": null
+  },
+  {
+   "tag": "xx-reality-46",
+   "server": "82.153.233.79",
+   "port": 52014,
+   "protocol": "vless-reality",
+   "region": "CH",
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 456,
+   "error": null
+  },
+  {
+   "tag": "xx-reality-39",
+   "server": "82.153.233.70",
+   "port": 52014,
+   "protocol": "vless-reality",
+   "region": "CH",
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 457,
+   "error": null
+  },
+  {
+   "tag": "de-reality-28",
+   "server": "82.153.62.161",
+   "port": 52014,
+   "protocol": "vless-reality",
+   "region": "DE",
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 459,
+   "error": null
+  },
+  {
+   "tag": "xx-reality-29",
+   "server": "82.153.233.25",
+   "port": 52014,
+   "protocol": "vless-reality",
+   "region": "CH",
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 462,
    "error": null
   },
   {
@@ -717,106 +553,7 @@
    "region": null,
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 556,
-   "error": null
-  },
-  {
-   "tag": "vmess-172.111.130.6-11371",
-   "server": "172.111.130.6",
-   "port": "11371",
-   "protocol": "vmess",
-   "region": "RO",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 558,
-   "error": null
-  },
-  {
-   "tag": "vmess-168.222.66.15-11371",
-   "server": "168.222.66.15",
-   "port": "11371",
-   "protocol": "vmess",
-   "region": "TR",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 570,
-   "error": null
-  },
-  {
-   "tag": "vmess-169.150.248.97-1270",
-   "server": "169.150.248.97",
-   "port": "1270",
-   "protocol": "vmess",
-   "region": "IL",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 580,
-   "error": null
-  },
-  {
-   "tag": "vless-46.28.67.55-443",
-   "server": "46.28.67.55",
-   "port": "443",
-   "protocol": "vless",
-   "region": "RO",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 587,
-   "error": null
-  },
-  {
-   "tag": "vmess-82.47.179.24-11371",
-   "server": "82.47.179.24",
-   "port": "11371",
-   "protocol": "vmess",
-   "region": "GR",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 614,
-   "error": null
-  },
-  {
-   "tag": "vmess-168.222.66.17-1270",
-   "server": "168.222.66.17",
-   "port": "1270",
-   "protocol": "vmess",
-   "region": "TR",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 630,
-   "error": null
-  },
-  {
-   "tag": "vmess-172.111.130.8-1270",
-   "server": "172.111.130.8",
-   "port": "1270",
-   "protocol": "vmess",
-   "region": "RO",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 632,
-   "error": null
-  },
-  {
-   "tag": "vless-168.222.66.16-52014",
-   "server": "168.222.66.16",
-   "port": "52014",
-   "protocol": "vless",
-   "region": "TR",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 633,
-   "error": null
-  },
-  {
-   "tag": "vless-79.108.166.145-443",
-   "server": "79.108.166.145",
-   "port": "443",
-   "protocol": "vless",
-   "region": "RO",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 639,
+   "latency_ms": 475,
    "error": null
   },
   {
@@ -827,51 +564,7 @@
    "region": null,
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 754,
-   "error": null
-  },
-  {
-   "tag": "vless-188.132.174.143-443",
-   "server": "188.132.174.143",
-   "port": "443",
-   "protocol": "vless",
-   "region": "TR",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 924,
-   "error": null
-  },
-  {
-   "tag": "vless-185.16.110.62-443",
-   "server": "185.16.110.62",
-   "port": 443,
-   "protocol": "vless-tls",
-   "region": null,
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 1229,
-   "error": null
-  },
-  {
-   "tag": "lt-891f0d-55",
-   "server": "45.88.183.55",
-   "port": 443,
-   "protocol": "vless-reality",
-   "region": "LT",
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 2685,
-   "error": null
-  },
-  {
-   "tag": "vless-172.67.159.162-443",
-   "server": "172.67.159.162",
-   "port": 443,
-   "protocol": "vless-tls",
-   "region": null,
-   "engine": "sing-box",
-   "verified": true,
-   "latency_ms": 3442,
+   "latency_ms": 731,
    "error": null
   },
   {
@@ -882,29 +575,29 @@
    "region": "NL",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 3748,
+   "latency_ms": 744,
    "error": null
   },
   {
-   "tag": "nl-1921f4-144",
-   "server": "164.5.225.144",
-   "port": 443,
+   "tag": "ca-reality-19",
+   "server": "178.93.212.61",
+   "port": 52014,
    "protocol": "vless-reality",
-   "region": "NL",
+   "region": "CA",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 3775,
+   "latency_ms": 1111,
    "error": null
   },
   {
-   "tag": "nl-1921f4-162",
-   "server": "13.141.51.162",
-   "port": 443,
+   "tag": "vless-195.123.227.30-4443",
+   "server": "195.123.227.30",
+   "port": 4443,
    "protocol": "vless-reality",
-   "region": "NL",
+   "region": null,
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 3866,
+   "latency_ms": 1600,
    "error": null
   },
   {
@@ -915,7 +608,51 @@
    "region": "NL",
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 4086,
+   "latency_ms": 2184,
+   "error": null
+  },
+  {
+   "tag": "nl-1921f4-144",
+   "server": "164.5.225.144",
+   "port": 443,
+   "protocol": "vless-reality",
+   "region": "NL",
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 2244,
+   "error": null
+  },
+  {
+   "tag": "nl-1921f4-162",
+   "server": "13.141.51.162",
+   "port": 443,
+   "protocol": "vless-reality",
+   "region": "NL",
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 2246,
+   "error": null
+  },
+  {
+   "tag": "vless-77.92.157.140-443",
+   "server": "77.92.157.140",
+   "port": 443,
+   "protocol": "vless-reality",
+   "region": null,
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 2288,
+   "error": null
+  },
+  {
+   "tag": "lt-891f0d-55",
+   "server": "45.88.183.55",
+   "port": 443,
+   "protocol": "vless-reality",
+   "region": "LT",
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 2381,
    "error": null
   },
   {
@@ -926,8 +663,96 @@
    "region": null,
    "engine": "sing-box",
    "verified": true,
-   "latency_ms": 6959,
+   "latency_ms": 2519,
    "error": null
+  },
+  {
+   "tag": "ca-reality-8",
+   "server": "178.93.212.16",
+   "port": 52014,
+   "protocol": "vless-reality",
+   "region": "CA",
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 4348,
+   "error": null
+  },
+  {
+   "tag": "us-reality-5",
+   "server": "173.232.182.79",
+   "port": 52014,
+   "protocol": "vless-reality",
+   "region": "US",
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 4475,
+   "error": null
+  },
+  {
+   "tag": "de-reality-27",
+   "server": "82.153.62.34",
+   "port": 52014,
+   "protocol": "vless-reality",
+   "region": "DE",
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 4482,
+   "error": null
+  },
+  {
+   "tag": "ca-reality-22",
+   "server": "178.93.212.232",
+   "port": 52014,
+   "protocol": "vless-reality",
+   "region": "CA",
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 5096,
+   "error": null
+  },
+  {
+   "tag": "lt-891f0d-54",
+   "server": "45.15.179.54",
+   "port": 443,
+   "protocol": "vless-reality",
+   "region": "LT",
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 5514,
+   "error": null
+  },
+  {
+   "tag": "vless-172.67.159.162-443",
+   "server": "172.67.159.162",
+   "port": 443,
+   "protocol": "vless-tls",
+   "region": null,
+   "engine": "sing-box",
+   "verified": true,
+   "latency_ms": 5597,
+   "error": null
+  },
+  {
+   "tag": "vless-176.126.122.121-443",
+   "server": "176.126.122.121",
+   "port": 443,
+   "protocol": "vless-reality",
+   "region": null,
+   "engine": "sing-box",
+   "verified": false,
+   "latency_ms": null,
+   "error": "no response"
+  },
+  {
+   "tag": "vless-153.80.241.249-443",
+   "server": "153.80.241.249",
+   "port": 443,
+   "protocol": "vless-reality",
+   "region": null,
+   "engine": "sing-box",
+   "verified": false,
+   "latency_ms": null,
+   "error": "no response"
   },
   {
    "tag": "nl-cda086-46",
@@ -941,10 +766,10 @@
    "error": "socks connect refused rc=1"
   },
   {
-   "tag": "vless-2.26.54.230-443",
-   "server": "2.26.54.230",
+   "tag": "vless-185.16.110.62-443",
+   "server": "185.16.110.62",
    "port": 443,
-   "protocol": "vless-reality",
+   "protocol": "vless-tls",
    "region": null,
    "engine": "sing-box",
    "verified": false,
