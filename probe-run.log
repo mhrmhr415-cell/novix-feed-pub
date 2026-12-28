@@ -1,74 +1,74 @@
 probing 69 nodes with 20 workers
-[1/69] us2-reality-34 OK 120ms
-[2/69] us2-reality-7 OK 146ms
-[3/69] us2-reality-25 OK 141ms
-[4/69] us2-reality-52 OK 137ms
-[5/69] lt-891f0d-55 FAIL socks connect refused rc=1
-[6/69] us2-reality-61 OK 149ms
-[7/69] nl-cda086-46 OK 362ms
-[8/69] xx-reality-46 OK 401ms
-[9/69] xx-reality-29 OK 406ms
-[10/69] ca-reality-10 OK 72ms
-[11/69] de-reality-33 OK 399ms
-[12/69] de-reality-28 OK 458ms
-[13/69] xx-reality-48 OK 385ms
-[14/69] de-reality-42 OK 364ms
-[15/69] ca-reality-24 OK 139ms
-[16/69] de-reality-32 OK 389ms
-[17/69] xx-reality-39 OK 404ms
-[18/69] de-reality-35 OK 392ms
-[19/69] xx-reality-31 OK 386ms
-[20/69] de-reality-43 OK 395ms
-[21/69] xx-reality-30 OK 408ms
-[22/69] de-reality-40 OK 468ms
-[23/69] ca-reality-20 OK 100ms
-[24/69] ca-reality-17 OK 112ms
-[25/69] ca-reality-8 OK 120ms
-[26/69] de-reality-27 OK 392ms
-[27/69] de-reality-34 OK 392ms
-[28/69] ca-reality-18 OK 119ms
-[29/69] ca-reality-19 OK 124ms
-[30/69] us-reality-13 OK 62ms
-[31/69] us-reality-5 OK 76ms
-[32/69] ca-reality-22 OK 114ms
-[33/69] ca-reality-6 OK 137ms
-[34/69] ca-reality-49 OK 152ms
-[35/69] us-reality-12 OK 83ms
-[36/69] us-reality-14 OK 95ms
-[37/69] us-reality-52 OK 60ms
-[38/69] ca-reality-26 OK 102ms
-[39/69] us-reality-21 OK 57ms
-[40/69] us-reality-25 OK 92ms
-[41/69] de-reality-41 OK 502ms
-[42/69] us-reality-23 OK 72ms
-[43/69] us-reality-9 OK 151ms
-[44/69] us-reality-4 OK 102ms
-[45/69] us-reality-51 OK 105ms
-[46/69] us-reality-2 OK 148ms
-[47/69] us-reality-53 OK 70ms
-[48/69] us-reality-7 OK 179ms
-[49/69] us-reality-15 OK 136ms
-[50/69] us-reality-3 OK 166ms
-[51/69] us-reality-1 OK 164ms
-[52/69] us-reality-11 OK 149ms
-[53/69] vless-155.254.35.151-443 FAIL socks connect refused rc=5
-[54/69] vless-153.80.241.249-443 FAIL socks connect refused rc=1
-[55/69] nl-2d6b68-52 FAIL socks connect refused rc=1
-[56/69] nl-1921f4-162 FAIL no response
-[57/69] lt-891f0d-54 FAIL socks connect refused rc=1
-[58/69] vless-195.123.227.30-4443 FAIL no response
-[59/69] nl-1921f4-144 FAIL no response
-[60/69] nl-1921f4-125 FAIL no response
-[61/69] vless-77.92.157.140-443 FAIL no response
-[62/69] vless-188.114.99.137-2083 OK 859ms
-[63/69] vless-185.16.110.62-443 OK 3099ms
-[64/69] ca-reality-16 OK 4620ms
-[65/69] vless-104.21.0.1-443 OK 4255ms
+[1/69] us2-reality-34 OK 189ms
+[2/69] us2-reality-7 OK 205ms
+[3/69] us2-reality-52 OK 190ms
+[4/69] us2-reality-25 OK 174ms
+[5/69] us2-reality-61 OK 192ms
+[6/69] lt-891f0d-55 FAIL socks connect refused rc=1
+[7/69] nl-cda086-46 OK 467ms
+[8/69] xx-reality-48 OK 510ms
+[9/69] de-reality-35 OK 518ms
+[10/69] de-reality-40 OK 529ms
+[11/69] ca-reality-10 OK 190ms
+[12/69] de-reality-33 OK 486ms
+[13/69] ca-reality-24 OK 195ms
+[14/69] xx-reality-46 OK 499ms
+[15/69] de-reality-43 OK 507ms
+[16/69] xx-reality-30 OK 537ms
+[17/69] xx-reality-39 OK 529ms
+[18/69] xx-reality-29 OK 541ms
+[19/69] de-reality-28 OK 533ms
+[20/69] de-reality-42 OK 528ms
+[21/69] xx-reality-31 OK 498ms
+[22/69] de-reality-27 OK 511ms
+[23/69] de-reality-41 OK 479ms
+[24/69] de-reality-34 OK 622ms
+[25/69] ca-reality-8 OK 209ms
+[26/69] ca-reality-17 OK 209ms
+[27/69] ca-reality-20 OK 374ms
+[28/69] ca-reality-16 OK 407ms
+[29/69] de-reality-32 OK 873ms
+[30/69] ca-reality-19 OK 214ms
+[31/69] ca-reality-18 OK 199ms
+[32/69] ca-reality-22 OK 202ms
+[33/69] us-reality-13 OK 164ms
+[34/69] us-reality-52 OK 144ms
+[35/69] ca-reality-26 OK 195ms
+[36/69] ca-reality-6 OK 207ms
+[37/69] us-reality-12 OK 150ms
+[38/69] us-reality-23 OK 160ms
+[39/69] ca-reality-49 OK 199ms
+[40/69] us-reality-25 OK 143ms
+[41/69] us-reality-51 OK 158ms
+[42/69] us-reality-1 OK 240ms
+[43/69] us-reality-4 OK 157ms
+[44/69] us-reality-9 OK 262ms
+[45/69] us-reality-3 OK 242ms
+[46/69] us-reality-11 OK 215ms
+[47/69] us-reality-15 OK 257ms
+[48/69] vless-155.254.35.151-443 FAIL socks connect refused rc=5
+[49/69] us-reality-7 OK 229ms
+[50/69] us-reality-2 OK 223ms
+[51/69] nl-2d6b68-52 FAIL socks connect refused rc=1
+[52/69] vless-195.123.227.30-4443 FAIL no response
+[53/69] nl-1921f4-162 FAIL no response
+[54/69] us-reality-53 OK 874ms
+[55/69] nl-1921f4-144 FAIL no response
+[56/69] nl-1921f4-125 FAIL no response
+[57/69] vless-77.92.157.140-443 FAIL no response
+[58/69] lt-891f0d-54 FAIL socks connect refused rc=1
+[59/69] vless-188.114.99.137-2083 OK 1018ms
+[60/69] us-reality-14 OK 2623ms
+[61/69] vless-153.80.241.249-443 FAIL socks connect refused rc=1
+[62/69] vless-104.21.0.1-443 OK 1935ms
+[63/69] us-reality-5 OK 2772ms
+[64/69] us-reality-21 OK 4718ms
+[65/69] vless-191.217.204.1-443 FAIL socks connect refused rc=1
 [66/69] vless-176.126.122.121-443 FAIL socks connect refused rc=1
-[67/69] vless-191.217.204.1-443 FAIL socks connect refused rc=1
-[68/69] vless-2.26.54.230-443 FAIL TimeoutError
-[69/69] vless-172.67.159.162-443 FAIL TimeoutError
-alive 55/69 in 9.4s -> working.json
-protocol vless-reality: 52/65 alive, avg 297 ms
-protocol vless-tls: 3/4 alive, avg 2737 ms
-dead: lt-891f0d-55, vless-155.254.35.151-443, vless-153.80.241.249-443, nl-2d6b68-52, nl-1921f4-162, lt-891f0d-54, vless-195.123.227.30-4443, nl-1921f4-144, nl-1921f4-125, vless-77.92.157.140-443, vless-176.126.122.121-443, vless-191.217.204.1-443, vless-2.26.54.230-443, vless-172.67.159.162-443
+[67/69] vless-2.26.54.230-443 FAIL TimeoutError
+[68/69] vless-172.67.159.162-443 FAIL TimeoutError
+[69/69] vless-185.16.110.62-443 FAIL TimeoutError
+alive 54/69 in 10.7s -> working.json
+protocol vless-reality: 52/65 alive, avg 512 ms
+protocol vless-tls: 2/4 alive, avg 1476 ms
+dead: lt-891f0d-55, vless-155.254.35.151-443, nl-2d6b68-52, vless-195.123.227.30-4443, nl-1921f4-162, nl-1921f4-144, nl-1921f4-125, vless-77.92.157.140-443, lt-891f0d-54, vless-153.80.241.249-443, vless-191.217.204.1-443, vless-176.126.122.121-443, vless-2.26.54.230-443, vless-172.67.159.162-443, vless-185.16.110.62-443
